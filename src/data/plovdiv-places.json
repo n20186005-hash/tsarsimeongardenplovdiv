@@ -637,9 +637,9 @@
     "address": "Petko D. Petkov St",
     "source": "https://visitplovdiv.com/en/node/687",
     "detail": {
-      "en": "Use the Bulgarian name Света Петка in navigation and pause in the courtyard to take in the facade and bell tower.",
+      "en": "Use the local name Sveta Petka in navigation and pause in the courtyard to take in the facade and bell tower.",
       "bg": "В навигацията потърсете „Света Петка“ и спрете в двора за поглед към фасадата и камбанарията.",
-      "zh": "导航时可搜索保加利亚语「Света Петка」，到院内再看教堂立面和钟楼。"
+      "zh": "导航时可搜索教堂当地名称 Sveta Petka，到院内再看教堂立面和钟楼。"
     },
     "coords": [
       42.146392,
@@ -1307,7 +1307,21 @@
       "",
       "13:00–14:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "A smaller Roman performance building stood next to the forum. Find the curved seating and compare its footprint with the open square.",
+        "walk": "Look from General Gurko Street along the curve of the seats. Continue to the forum on Central Square for the next stop."
+      },
+      "bg": {
+        "history": "До форума е имало по-малка римска сграда за представления. Сравнете извивката на седалките с откритото пространство на площада.",
+        "walk": "Погледнете към седалките откъм ул. „Ген. Гурко“, после продължете към форума на Централния площад."
+      },
+      "zh": {
+        "history": "罗马小剧场紧邻古广场。找弧形坐席，把它的尺度与开敞的古广场对照看。",
+        "walk": "从古尔科将军街沿坐席弧线取景，再到中央广场看古罗马广场遗址。"
+      }
+    }
   },
   {
     "slug": "roman-stadium",
@@ -1334,7 +1348,21 @@
       "09:30–18:00",
       "12:30–13:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The exposed curved end at Dzhumaya Square gives a sense of the stadium hidden under the pedestrian street. The stone tiers are the best first landmark.",
+        "walk": "Walk up the Main Street and start at the square railings for a wide view of the exposed curve, then follow the signed visitor access."
+      },
+      "bg": {
+        "history": "Видимият завой при Джумаята показва мащаба на стадиона под Главната. Каменните редове са най-лесният ориентир.",
+        "walk": "Стигнете по Главната до площада, погледнете извивката от парапета и продължете по обозначения вход."
+      },
+      "zh": {
+        "history": "朱马亚广场露出的弧形端部透露了埋在主街下方的体育场尺度。先找层叠的石座席。",
+        "walk": "沿主街走到广场，从栏杆旁拍完整弧线，再沿标识到参观入口。"
+      }
+    }
   },
   {
     "slug": "dzhumaya-mosque",
@@ -1354,7 +1382,21 @@
       3.3,
       13
     ],
-    "photo": "/gallery/plovdiv/dzhumaya-mosque.webp"
+    "photo": "/gallery/plovdiv/dzhumaya-mosque.webp",
+    "guide": {
+      "en": {
+        "history": "The Ottoman mosque anchors the square above the Roman stadium. Look at its brick-and-stone walls and the minaret from the public square.",
+        "walk": "Approach from the Main Street and keep to the edge of Dzhumaya Square for a full view. Leave the prayer entrance clear."
+      },
+      "bg": {
+        "history": "Османската джамия оформя площада над Римския стадион. От откритото пространство вижте зида от тухли и камък и минарето.",
+        "walk": "Приближете по Главната и застанете в края на площада за цялостен кадър, като оставите входа свободен."
+      },
+      "zh": {
+        "history": "奥斯曼时期的清真寺坐落在罗马体育场上方的广场边。留意砖石墙面和宣礼塔。",
+        "walk": "从主街走到朱马亚广场，在边缘拍建筑全貌，给礼拜入口留出通道。"
+      }
+    }
   },
   {
     "slug": "old-town",
@@ -1374,7 +1416,21 @@
       3.5,
       384
     ],
-    "photo": "/gallery/plovdiv/old-town.webp"
+    "photo": "/gallery/plovdiv/old-town.webp",
+    "guide": {
+      "en": {
+        "history": "The architectural reserve gathers Revival-era houses, churches and ancient remains on the city hills. The cobbled street profile is part of the visit.",
+        "walk": "Climb Saborna Street to Hisar Kapia. Pause before the gate to frame the overhanging houses and choose a museum for the return leg."
+      },
+      "bg": {
+        "history": "Резерватът събира възрожденски къщи, храмове и антични останки по хълмовете. Калдъръмът е част от облика му.",
+        "walk": "Изкачете ул. „Съборна“ до Хисар капия. Снимайте еркерите преди портата и изберете музей за връщането."
+      },
+      "zh": {
+        "history": "老城保护区在山坡上聚集复兴时期宅邸、教堂和古代遗迹，石板路本身也值得看。",
+        "walk": "沿萨博尔纳街登坡到老城门，过门前拍外挑老宅，回程选一家博物馆。"
+      }
+    }
   },
   {
     "slug": "natural-history-museum",
@@ -1394,7 +1450,21 @@
       4.2,
       13
     ],
-    "photo": "/gallery/plovdiv/natural-history-museum.webp"
+    "photo": "/gallery/plovdiv/natural-history-museum.webp",
+    "guide": {
+      "en": {
+        "history": "The museum brings together collections of animals and the natural environment. Use the gallery signs to follow the exhibits that interest your group.",
+        "walk": "Walk west from the main pedestrian area to Hristo G. Danov Street. Photograph the facade from the opposite pavement and leave bags out of busy gallery aisles."
+      },
+      "bg": {
+        "history": "Музеят събира колекции за животните и природната среда. Изберете залите според интересите на групата.",
+        "walk": "От Главната тръгнете на запад към ул. „Христо Г. Данов“. Снимайте фасадата от отсрещния тротоар и оставете проходите в залите свободни."
+      },
+      "zh": {
+        "history": "自然史博物馆汇集动物和自然环境展品，可按同行人的兴趣选择展厅。",
+        "walk": "从主街向西走到赫里斯托·达诺夫街，在对面人行道拍外观。参观时给展厅通道留出空间。"
+      }
+    }
   },
   {
     "slug": "sahat-tepe-clock-tower",
@@ -1414,7 +1484,21 @@
       3.6,
       5
     ],
-    "photo": "/gallery/plovdiv/sahat-tepe-clock-tower.webp"
+    "photo": "/gallery/plovdiv/sahat-tepe-clock-tower.webp",
+    "guide": {
+      "en": {
+        "history": "The tower stands on the hill above the central streets. Its vertical silhouette and the sloping paths give a contrast with the flat pedestrian centre.",
+        "walk": "Follow the uphill path to the tower, then step back on level ground to include the hill in the frame."
+      },
+      "bg": {
+        "history": "Кулата се издига на хълма над централните улици. Вертикалният ѝ силует контрастира с наклонените пътеки.",
+        "walk": "Следвайте пътеката нагоре и отстъпете на равно място, за да включите хълма в кадър."
+      },
+      "zh": {
+        "history": "钟楼位于中心街区上方的萨哈特山。钟楼的竖向轮廓和倾斜山道与平坦的步行区形成对照。",
+        "walk": "沿登坡步道上行，在地面平整的位置退后，把山坡和钟楼收入同一画面。"
+      }
+    }
   },
   {
     "slug": "ancient-theatre",
@@ -1441,7 +1525,21 @@
       "09:30–18:00",
       "12:30–13:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The Roman theatre’s stone seating opens toward the stage architecture and the city beyond. From the upper section the whole bowl is easier to read.",
+        "walk": "Use the entrance on Tsar Ivaylo Street. Start with a wide view from the authorized upper walkway and follow the signs for lower tiers where open."
+      },
+      "bg": {
+        "history": "Каменните седалки на театъра се отварят към сцената и гледката към града. От горната част цялата форма се вижда по-лесно.",
+        "walk": "Влезте от ул. „Цар Ивайло“. Започнете с широк кадър от горната пътека и следвайте указанията към достъпните долни редове."
+      },
+      "zh": {
+        "history": "罗马剧场的石座席朝向舞台建筑和远处的城市。上部位置更容易看清整个剧场的碗形布局。",
+        "walk": "从沙皇伊瓦伊洛街入场，先在开放的上部走道拍全景，再按路标去开放的下层。"
+      }
+    }
   },
   {
     "slug": "roman-forum",
@@ -1461,7 +1559,21 @@
       3.4,
       1049
     ],
-    "photo": "/gallery/plovdiv/roman-forum.webp"
+    "photo": "/gallery/plovdiv/roman-forum.webp",
+    "guide": {
+      "en": {
+        "history": "The excavations beside Central Square mark the public heart of Roman Philippopolis. Look for the surviving paving and column elements at the lower level.",
+        "walk": "Start on the square edge and follow the public perimeter to compare different angles. Include the modern square in one photo to show the difference in levels."
+      },
+      "bg": {
+        "history": "Разкопките до Централния площад отбелязват обществения център на римския Филипопол. Потърсете запазените плочи и части от колони.",
+        "walk": "Тръгнете от ръба на площада и следвайте обществения обход. Включете и съвременния площад, за да покажете разликата в нивата."
+      },
+      "zh": {
+        "history": "中央广场边的遗址是古罗马菲利波波利斯公共中心的一部分，在较低的一层还能辨出石铺面和柱构件。",
+        "walk": "沿广场边的公共通道绕看不同角度，拍一张带现代广场的照片比较两个地面高度。"
+      }
+    }
   },
   {
     "slug": "main-pedestrian-street",
@@ -1481,7 +1593,21 @@
       3.4,
       354
     ],
-    "photo": "/gallery/plovdiv/main-pedestrian-street.webp"
+    "photo": "/gallery/plovdiv/main-pedestrian-street.webp",
+    "guide": {
+      "en": {
+        "history": "The shopping street links Central Square to the Roman Stadium. Look up from the shop signs to the cornices and balconies of the older buildings.",
+        "walk": "Walk north from Central Square, pause at Stefan Stambolov Square and look back along the pedestrian axis before reaching Dzhumaya Square."
+      },
+      "bg": {
+        "history": "Главната свързва Централния площад с Римския стадион. Вдигнете поглед над витрините към корнизите и балконите.",
+        "walk": "Тръгнете на север от Централния площад, спрете на пл. „Стефан Стамболов“ и погледнете назад, преди да стигнете Джумаята."
+      },
+      "zh": {
+        "history": "主步行街把中央广场与罗马体育场连起来。视线越过商铺招牌，留意老建筑的檐口和阳台。",
+        "walk": "从中央广场北行，经斯特凡·斯坦博洛夫广场回望步行轴线，再走到朱马亚广场。"
+      }
+    }
   },
   {
     "slug": "kapana",
@@ -1497,7 +1623,21 @@
       3.2,
       217
     ],
-    "photo": "/gallery/plovdiv/kapana.webp"
+    "photo": "/gallery/plovdiv/kapana.webp",
+    "guide": {
+      "en": {
+        "history": "Narrow workshop streets shape the former crafts quarter. The small frontages and sharp corners reward a slower walk between studios and cafes.",
+        "walk": "Enter from Dzhumaya Square, take two or three side streets and return through Hristo Dyukmedzhiev Street. Look back from a corner for the layered facades."
+      },
+      "bg": {
+        "history": "Тесните улици на ателиетата пазят облика на стария занаятчийски квартал. Огледайте малките фасади и острите ъгли.",
+        "walk": "Влезте откъм Джумаята, минете по две-три пресечки и се върнете по ул. „Христо Дюкмеджиев“. Погледнете назад от ъгъла."
+      },
+      "zh": {
+        "history": "旧手工业街区由窄巷和小店面组成。放慢脚步，从转角看不同宽度和高度的立面。",
+        "walk": "从朱马亚广场入巷，穿过两三条小街，再沿赫里斯托·久克梅吉耶夫街折返，在街角取景。"
+      }
+    }
   },
   {
     "slug": "bishops-basilica",
@@ -1522,7 +1662,21 @@
       "daily",
       "09:00–18:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The museum encloses the floor mosaics of an early Christian basilica. Compare the birds and geometric bands in different areas of the pavement.",
+        "walk": "Use the entrance on Maria Luiza Boulevard and take the raised viewing paths. Photograph a whole mosaic panel from above where allowed."
+      },
+      "bg": {
+        "history": "Музеят пази подовите мозайки на раннохристиянска базилика. Сравнете птиците и геометричните пояси в различните пана.",
+        "walk": "Влезте от бул. „Княгиня Мария Луиза“ и следвайте повдигнатите пътеки. Където е разрешено, снимайте цяло пано отгоре."
+      },
+      "zh": {
+        "history": "展馆保留早期基督教巴西利卡的马赛克地坪。把不同区域的鸟纹和几何边带放在一起比较。",
+        "walk": "从玛丽亚·路易莎大道入馆，走架高观赏道，允许拍照时从上方拍一块完整图案。"
+      }
+    }
   },
   {
     "slug": "central-square",
@@ -1540,6 +1694,20 @@
       "en": "Roman Forum ruins beside Central Square in Plovdiv",
       "bg": "Римският форум до Централния площад в Пловдив",
       "zh": "普罗夫迪夫中央广场旁的罗马广场遗址"
+    },
+    "guide": {
+      "en": {
+        "history": "The square brings the modern city, the garden and the Roman forum together around the central post office.",
+        "walk": "Start at the garden edge and walk toward the post office. Step back on the open square to frame the modern facade and the archaeological level together."
+      },
+      "bg": {
+        "history": "Централният площад събира съвременния град, градината и римския форум около Централна поща.",
+        "walk": "Тръгнете от градината към пощата. От откритата част на площада снимайте фасадата и археологическото ниво в един кадър."
+      },
+      "zh": {
+        "history": "中央邮局周围把现代广场、花园和罗马遗址连在一起。",
+        "walk": "从花园边走向邮局，再退到广场开阔处，把现代建筑和较低的遗址层一起拍入。"
+      }
     }
   }
 ]

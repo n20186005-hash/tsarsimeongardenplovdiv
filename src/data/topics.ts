@@ -3475,9 +3475,9 @@ export const TOPICS: TopicDef[] = [
     bg: {
       title: 'Сахат тепе и часовниковата кула',
       description:
-        'Сахат тепе (часовниковата кула): изглед, стъпала, маршрут от парка и връзка с тройния хълм.',
+        'Сахат тепе (часовниковата кула): изглед, стъпала, маршрут от парка и връзка с централната пешеходна зона.',
       intro:
-        'Сахат тепе е един от Трите хълма с часовникова кула и панорама към града. От парка се стига пеша с изкачване.',
+        'Сахат тепе е хълм над централната пешеходна зона, с часовникова кула и гледка към града. От парка се стига пеша с изкачване.',
       sections: [
         {
           heading: 'Какво е',
@@ -3485,11 +3485,11 @@ export const TOPICS: TopicDef[] = [
         },
         {
           heading: 'Изкачване',
-          body: 'Има стъпала и наклон; не сме проверили самостоятелно достъпността за колички.',
+          body: 'Пътеката има стъпала и наклон. За разходка без изкачване потърсете гледка към хълма от центъра.',
         },
         {
           heading: 'Маршрут',
-          body: 'От парка пеша около 15–20 минути нагоре към Трихълмието.',
+          body: 'От парка предвидете около 15–20 минути пеша до кулата с изкачването.',
         },
       ],
       faq: [
@@ -3511,9 +3511,9 @@ export const TOPICS: TopicDef[] = [
     en: {
       title: 'Sahat Tepe & the Clock Tower',
       description:
-        'Sahat Tepe (the clock tower hill): viewpoint, steps, route from the park, and the link to the Three Hills.',
+        'Sahat Tepe (the clock tower hill): viewpoint, steps, route from the park, and the central pedestrian district.',
       intro:
-        'Sahat Tepe is one of the Three Hills with a historic clock tower and a city panorama. You can reach it on foot from the park with a climb.',
+        'Sahat Tepe rises above the central pedestrian district, with a historic clock tower and views over the city. You can reach it on foot from the park with a climb.',
       sections: [
         {
           heading: 'What it is',
@@ -3521,11 +3521,11 @@ export const TOPICS: TopicDef[] = [
         },
         {
           heading: 'The climb',
-          body: 'There are steps and a slope; we have not independently verified wheelchair access.',
+          body: 'The footpath includes steps and a slope. For a visit without the climb, look toward the hill from the centre.',
         },
         {
           heading: 'Route',
-          body: 'From the park about a 15–20 minute uphill walk towards the Three Hills.',
+          body: 'Allow around 15–20 minutes from the park, including the climb to the tower.',
         },
       ],
       faq: [
@@ -3547,9 +3547,9 @@ export const TOPICS: TopicDef[] = [
     zh: {
       title: '萨哈特山与钟楼',
       description:
-        '萨哈特山（钟楼山）：观景、台阶、从公园的路线，与三丘的联系。',
+        '萨哈特山（钟楼山）：观景、台阶、从公园的路线，附近步行区。',
       intro:
-        '萨哈特山（Sahat Tepe）是“三丘”之一，山上有历史钟楼与城市全景。从公园可步行登顶。',
+        '萨哈特山在市中心步行区上方，山顶有历史钟楼，也能俯瞰市区。从公园可步行登顶。',
       sections: [
         {
           heading: '简介',
@@ -3557,11 +3557,11 @@ export const TOPICS: TopicDef[] = [
         },
         {
           heading: '登顶',
-          body: '有台阶与坡道；轮椅可达性我们未独立核实，请在现场确认。',
+          body: '登顶步道有台阶和坡段。想避开爬坡，可以在市区平地远观钟楼。',
         },
         {
           heading: '路线',
-          body: '从公园向三丘方向步行约 15–20 分钟上坡。',
+          body: '从花园步行到钟楼约15至20分钟，最后一段上坡。',
         },
       ],
       faq: [

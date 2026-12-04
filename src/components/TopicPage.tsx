@@ -1,5 +1,6 @@
-import PlaceVisit from '@/components/PlaceVisit';
-import { getPlace, nearbyCopy, placeMap, placeSchedule } from '@/data/plovdiv';
+import { visitorDetails } from '@/data/plovdiv-visit';
+import PlaceVisit, { placeVisitCopy } from '@/components/PlaceVisit';
+import { getPlace, nearbyCopy, placeMap, placeSchedule, placeAccess } from '@/data/plovdiv';
 import { siteConfig } from '@/config';
 import { relatedTopics, type Locale, type TopicContent, type TopicGroup } from '@/data/topics';
 import Header from '@/components/Header';
@@ -30,7 +31,31 @@ export default function TopicPage({ locale, slug, content }: Props) {
   const url = `${base}/${locale}/${slug}`;
   const place = getPlace(slug);
   const language = locale as Locale;
-  const schedule = place && placeSchedule(place, language);
+  const visit = place && visitorDetails(place.slug, language);
+  const hours = place && (visit?.hours ?? placeSchedule(place, language)?.summary);
+  const guide = place?.guide?.[language];
+  const translations = {
+    en: { price: 'How much is admission?', hours: 'What time can I visit?', route: 'Where should I walk once I arrive?', tips: 'What should I know before entering?', outside: 'What makes the site distinctive?', review: 'Read visitor reviews' },
+    bg: { price: 'Колко струва входът?', hours: 'В колко часа мога да посетя обекта?', route: 'Откъде да мина след пристигане?', tips: 'Какво да знам преди посещението?', outside: 'С какво се отличава обектът?', review: 'Прочетете отзиви' },
+    zh: { price: '参观门票多少钱？', hours: '什么时间可入场？', route: '到了景点之后怎么走？', tips: '到访时有哪些参观礼仪？', outside: '这个景点有什么特色？', review: '查看游客评价' },
+  };
+  const t = translations[language];
+  const openStop = place && (['outdoor', 'exterior'].includes(place.kind) || place.slug === 'old-town');
+  const visitWhen = hours ?? (openStop ? {
+    en: 'Visit in daylight to see the approach and the details clearly.',
+    bg: 'Посетете мястото по светло, за да виждате ясно подхода и детайлите.',
+    zh: '选白天到访，入口路况和建筑细节都更容易看清。',
+  }[language] : undefined);
+  const extra = [
+    ...(visit?.price ? [{ question: t.price, answer: visit.price }] : []),
+    ...(visitWhen ? [{ question: t.hours, answer: visitWhen }] : []),
+    ...(guide && place && !place.detail ? [
+      { question: t.route, answer: guide.walk },
+      { question: t.tips, answer: placeAccess(place, language) },
+      { question: t.outside, answer: guide.history },
+    ] : []),
+  ];
+  const faq = [...content.faq, ...extra.filter(f => !content.faq.some(old => old.question === f.question))];
   const placeId = `${base}/bg/${slug}#attraction`;
   const homeUrl = `${base}/${locale}`;
 
@@ -74,10 +99,10 @@ export default function TopicPage({ locale, slug, content }: Props) {
         ...(place.coords ? { geo: { '@type': 'GeoCoordinates', latitude: place.coords[0], longitude: place.coords[1] } } : {}),
         ...(place.photo ? { image: `${base}${place.photo}` } : {}),
       }] : []),
-      ...(content.faq.length ? [{
+      ...(faq.length ? [{
         '@type': 'FAQPage',
         '@id': `${url}#faq`,
-        mainEntity: content.faq.map((f) => ({
+        mainEntity: faq.map((f) => ({
           '@type': 'Question',
           name: f.question,
           acceptedAnswer: { '@type': 'Answer', text: f.answer },
@@ -94,18 +119,18 @@ export default function TopicPage({ locale, slug, content }: Props) {
       <main>
         <article className="mx-auto max-w-4xl px-5 py-12 space-y-8 [&_h1]:text-4xl [&_h2]:text-2xl [&_h2]:mb-3 [&_a]:underline">
           <header>
-            <h1>{content.title}</h1>
-            <p>{place?.guide?.[language] ? place.address : content.intro}</p>
-            {place?.guide?.[language] && (
+            <h1>{place?.names[language] ?? content.title}</h1>
+            {place && <p>{placeVisitCopy[language].kinds[place.kind]} · {place.address}</p>}
+            {place && (
               <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
-                {place.rating && <span>{nearbyCopy[language].labels[8]} · {place.rating[0]}/5 ({place.rating[1]})</span>}
-                {schedule && <span>{schedule.summary}</span>}
+                {place.rating ? <span>{nearbyCopy[language].labels[8]} · {place.rating[0]}/5 ({place.rating[1]})</span> : <a href="#visitor-reviews">{t.review}</a>}
+                {hours ? <span>{hours}</span> : <a href="#opening-hours">{translations[language].hours}</a>}
                 <a href={placeMap(place)}>{nearbyCopy[language].labels[6]}</a>
               </div>
             )}
           </header>
 
-          <PlaceVisit slug={slug} locale={language} />
+          {place ? <PlaceVisit slug={slug} locale={language} intro={content.intro} /> : <p>{content.intro}</p>}
 
           {content.sections.map((s) => (
             <section key={s.heading}>
@@ -114,7 +139,7 @@ export default function TopicPage({ locale, slug, content }: Props) {
             </section>
           ))}
 
-          {content.faq.length > 0 && (
+          {faq.length > 0 && (
             <section>
               <h2>
                 {locale === 'bg'
@@ -123,7 +148,7 @@ export default function TopicPage({ locale, slug, content }: Props) {
                     ? '常见问题'
                     : 'Frequently asked questions'}
               </h2>
-              {content.faq.map((f) => (
+              {faq.map((f) => (
                 <details key={f.question}>
                   <summary>{f.question}</summary>
                   <p>{f.answer}</p>
