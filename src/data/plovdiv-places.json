@@ -1,0 +1,1083 @@
+[
+  {
+    "slug": "balabanov-house",
+    "kind": "old",
+    "names": {
+      "en": "Balabanov House",
+      "bg": "Балабанова къща",
+      "zh": "巴拉巴诺夫故居"
+    },
+    "address": "57 Konstantin Stoilov St",
+    "source": "https://visitplovdiv.com/en/node/529",
+    "detail": {
+      "en": "Look up at the carved ceiling in the reception hall, then compare the proportions of the smaller rooms.",
+      "bg": "Погледнете резбования таван в приемната и сравнете размерите на по-малките стаи.",
+      "zh": "先抬头看接待厅的木雕天花板，再比较两侧小房间的格局。"
+    },
+    "coords": [
+      42.149973,
+      24.751794
+    ],
+    "rating": [
+      3.3,
+      29
+    ],
+    "photo": "/gallery/plovdiv/balabanov-house.webp",
+    "hours": [
+      "tu-su",
+      "09:00–17:30",
+      "09:30–18:00",
+      "13:00–13:30"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "hindliyan-house",
+    "kind": "old",
+    "names": {
+      "en": "Hindliyan House",
+      "bg": "Къща Хиндлиян",
+      "zh": "欣德利扬故居"
+    },
+    "address": "4 Artin Gidikov St",
+    "source": "https://visitplovdiv.com/en/node/530",
+    "detail": {
+      "en": "Look for the painted views of distant cities and the old bath built into the house.",
+      "bg": "Потърсете изрисуваните изгледи на далечни градове и старата баня в къщата.",
+      "zh": "重点看墙上的异国城市风景画，以及宅内保留下来的浴室。"
+    },
+    "coords": [
+      42.149956,
+      24.751263
+    ],
+    "rating": [
+      3.7,
+      27
+    ],
+    "photo": "/gallery/plovdiv/hindliyan-house.webp",
+    "hours": [
+      "tu-su",
+      "09:00–17:30",
+      "09:30–18:00",
+      "12:30–13:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "nedkovich-house",
+    "kind": "old",
+    "names": {
+      "en": "Nedkovich House",
+      "bg": "Къща Недкович",
+      "zh": "内德科维奇故居"
+    },
+    "address": "3 Tsanko Lavrenov St",
+    "source": "https://visitplovdiv.com/en/node/531",
+    "detail": {
+      "en": "Start in the courtyard and compare the painted facade with the furnished rooms upstairs.",
+      "bg": "Започнете от двора и сравнете изписаната фасада с обзаведените стаи на горния етаж.",
+      "zh": "先在院子里看彩绘立面，再上楼看保留家具陈设的房间。"
+    },
+    "coords": [
+      42.149792,
+      24.753617
+    ],
+    "rating": [
+      3.4,
+      25
+    ],
+    "photo": "/gallery/plovdiv/nedkovich-house.webp",
+    "hours": [
+      "mo-sa",
+      "09:00–17:30",
+      "09:30–18:00",
+      "12:30–13:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "klianti-house",
+    "kind": "old",
+    "names": {
+      "en": "Klianti House",
+      "bg": "Къща Клианти",
+      "zh": "克利安蒂故居"
+    },
+    "address": "3A Todor Samodumov St",
+    "source": "https://visitplovdiv.com/en/node/682",
+    "detail": {
+      "en": "Pause for the painted ceilings and built-in cupboards, which make the upstairs rooms worth a slow visit.",
+      "bg": "Разгледайте изписаните тавани и вградените долапи в стаите на горния етаж.",
+      "zh": "楼上值得慢慢看，尤其是彩绘天花板和嵌在墙内的木柜。"
+    },
+    "coords": [
+      42.14751,
+      24.75238
+    ],
+    "rating": [
+      3.3,
+      477
+    ],
+    "photo": "/gallery/plovdiv/klianti-house.webp",
+    "hours": [
+      "daily",
+      "09:00–17:30",
+      "09:30–18:00",
+      "13:00–13:30"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "hristo-danov-house",
+    "kind": "history",
+    "names": {
+      "en": "Hristo G. Danov House",
+      "bg": "Къща „Христо Г. Данов“",
+      "zh": "赫里斯托·达诺夫故居"
+    },
+    "address": "2 Mitropolit Paisiy St",
+    "source": "https://visitplovdiv.com/en/node/848",
+    "detail": {
+      "en": "The book-publishing exhibition shows how textbooks and other printed works found their readers in the nineteenth century.",
+      "bg": "Експозицията за книгоиздаване показва как учебниците и другите печатни издания достигат до читателите през XIX век.",
+      "zh": "这里的出版史展以课本和其他印刷品讲述19世纪书籍如何走进读者手中。"
+    },
+    "coords": [
+      42.147754,
+      24.749601
+    ],
+    "rating": [
+      3.6,
+      8
+    ],
+    "photo": "/gallery/plovdiv/hristo-danov-house.webp"
+  },
+  {
+    "slug": "hippocrates-pharmacy",
+    "kind": "old",
+    "names": {
+      "en": "Hippocrates Pharmacy Museum",
+      "bg": "Аптека музей „Хипократ“",
+      "zh": "希波克拉底药房博物馆"
+    },
+    "address": "16 Saborna St",
+    "source": "https://visitplovdiv.com/en/node/533",
+    "detail": {
+      "en": "Follow the visit from pharmacy counter and medicine bottles to the equipment used to prepare remedies.",
+      "bg": "Проследете пътя от аптекарския тезгях и шишенцата до уредите за приготвяне на лекарства.",
+      "zh": "从药房柜台和药瓶看到配药器具，便能串起传统药房的工作流程。"
+    },
+    "coords": [
+      42.148947,
+      24.752306
+    ],
+    "rating": [
+      3.3,
+      12
+    ],
+    "photo": "/gallery/plovdiv/hippocrates-pharmacy.webp",
+    "hours": [
+      "tu-su",
+      "09:00–17:30",
+      "09:30–18:00",
+      "12:30–13:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "hisar-kapia",
+    "kind": "outdoor",
+    "names": {
+      "en": "Hisar Kapia Gate",
+      "bg": "Хисар капия",
+      "zh": "希萨尔卡皮亚城门"
+    },
+    "address": "Saborna St",
+    "source": "https://visitplovdiv.com/en/node/681",
+    "detail": {
+      "en": "Frame the arch together with the overhanging house fronts, then walk through to see the stonework from the other side.",
+      "bg": "Снимайте арката с надвисналите фасади и минете през нея, за да видите зида от другата страна.",
+      "zh": "把拱门和探出街面的老房子一同拍下，再穿过城门看另一侧的石墙。"
+    },
+    "coords": [
+      42.149461,
+      24.754538
+    ],
+    "rating": [
+      3.7,
+      14
+    ],
+    "photo": "/gallery/plovdiv/hisar-kapia.webp"
+  },
+  {
+    "slug": "small-basilica",
+    "kind": "old",
+    "names": {
+      "en": "Small Basilica of Philippopolis",
+      "bg": "Малка базилика на Филипопол",
+      "zh": "菲利波波利斯小巴西利卡"
+    },
+    "address": "31A Knyaginya Maria Luiza Blvd",
+    "source": "https://visitplovdiv.com/en/node/675",
+    "detail": {
+      "en": "Spend time at the baptistery mosaics and look for the deer motifs in the floor.",
+      "bg": "Отделете време за мозайките в баптистерия и потърсете изображенията на елени.",
+      "zh": "进入展馆后，用些时间看洗礼堂的马赛克，留意地面上的鹿纹。"
+    },
+    "coords": [
+      42.146426,
+      24.759658
+    ],
+    "rating": [
+      3.3,
+      835
+    ],
+    "photo": "/gallery/plovdiv/small-basilica.webp",
+    "hours": [
+      "daily",
+      "09:30–18:00",
+      "",
+      "12:30–13:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "archaeological-museum",
+    "kind": "museum",
+    "names": {
+      "en": "Regional Archaeological Museum",
+      "bg": "Регионален археологически музей",
+      "zh": "普罗夫迪夫地区考古博物馆"
+    },
+    "address": "1 Saedinenie Sq",
+    "source": "https://visitplovdiv.com/en/node/840",
+    "detail": {
+      "en": "Use the archaeological galleries to put the Thracian, Roman and later layers of Plovdiv in order before seeing the ruins outdoors.",
+      "bg": "Подредете тракийските, римските и по-късните пластове на Пловдив в залите, преди да разгледате руините навън.",
+      "zh": "先在展厅理清色雷斯、罗马和后世的时间线，再去看城里的露天遗址。"
+    },
+    "coords": [
+      42.15149,
+      24.745002
+    ],
+    "rating": [
+      3.7,
+      21
+    ],
+    "photo": "/gallery/plovdiv/archaeological-museum.webp"
+  },
+  {
+    "slug": "ethnographic-museum",
+    "kind": "museum",
+    "names": {
+      "en": "Regional Ethnographic Museum",
+      "bg": "Регионален етнографски музей",
+      "zh": "普罗夫迪夫地区民族志博物馆"
+    },
+    "address": "2 Dr Stoyan Chomakov St",
+    "source": "https://visitplovdiv.com/en/node/844",
+    "detail": {
+      "en": "From the courtyard, take in the curved facade of Kuyumdzhioglu House before going inside to see the crafts and textiles.",
+      "bg": "От двора разгледайте извитата фасада на Куюмджиевата къща, преди да влезете при занаятите и тъканите.",
+      "zh": "先在院内看库尤姆久奥卢宅邸的弧形立面，再进馆看手工艺品和织物。"
+    },
+    "coords": [
+      42.150028,
+      24.753203
+    ],
+    "rating": [
+      4.0,
+      34
+    ],
+    "photo": "/gallery/plovdiv/ethnographic-museum.webp"
+  },
+  {
+    "slug": "unification-museum",
+    "kind": "history",
+    "names": {
+      "en": "Museum of Bulgarian Unification",
+      "bg": "Музей на Съединението",
+      "zh": "保加利亚统一博物馆"
+    },
+    "address": "1 Saedinenie Sq",
+    "source": "https://visitplovdiv.com/en/node/820",
+    "detail": {
+      "en": "Read the 1885 story inside the former Eastern Rumelia assembly building, then step outside to see how the square bears its name.",
+      "bg": "Проследете събитията от 1885 г. в сградата на бившето Областно събрание на Източна Румелия, после излезте на площада.",
+      "zh": "在原东鲁米利亚议会建筑里了解1885年的统一历程，再回到广场看这段历史如何留在地名里。"
+    },
+    "coords": [
+      42.151422,
+      24.745319
+    ],
+    "rating": [
+      3.3,
+      18
+    ],
+    "photo": "/gallery/plovdiv/unification-museum.webp"
+  },
+  {
+    "slug": "bulgarian-revival-museum",
+    "kind": "history",
+    "names": {
+      "en": "Bulgarian National Revival Exhibition",
+      "bg": "Експозиция „Българско възраждане“",
+      "zh": "保加利亚民族复兴展馆"
+    },
+    "address": "1 Tsanko Lavrenov St",
+    "source": "https://visitplovdiv.com/en/node/850",
+    "detail": {
+      "en": "Look at the exhibits on education and civic life inside Georgiadi House, then pause outside to see how it meets the cobbled lane.",
+      "bg": "В къща Георгиади разгледайте темите за просветата и обществения живот, после вижте как сградата следва калдъръмената улица.",
+      "zh": "在格奥尔基亚迪宅邸内看教育与城市生活展，出门后再看建筑如何贴着石板街展开。"
+    },
+    "coords": [
+      42.149833,
+      24.753407
+    ],
+    "rating": [
+      3.8,
+      21
+    ],
+    "photo": "/gallery/plovdiv/bulgarian-revival-museum.webp"
+  },
+  {
+    "slug": "st-marina-church",
+    "kind": "church",
+    "names": {
+      "en": "St Marina Church",
+      "bg": "Храм „Света Марина“",
+      "zh": "圣玛丽娜教堂"
+    },
+    "address": "7 Dr Valkovich St",
+    "source": "https://visitplovdiv.com/en/node/573",
+    "detail": {
+      "en": "Look for the timber bell tower at the entrance and the long carved iconostasis inside.",
+      "bg": "Потърсете дървената камбанария при входа и дългия резбован иконостас вътре.",
+      "zh": "入口处先看木结构钟楼，进殿后再看长形木雕圣像屏。"
+    },
+    "coords": [
+      42.14618,
+      24.750529
+    ],
+    "rating": [
+      3.9,
+      12
+    ],
+    "photo": "/gallery/plovdiv/st-marina-church.webp"
+  },
+  {
+    "slug": "constantine-helena-church",
+    "kind": "church",
+    "names": {
+      "en": "St Constantine and Helena Church",
+      "bg": "Храм „Св. св. Константин и Елена“",
+      "zh": "圣君士坦丁与海伦娜教堂"
+    },
+    "address": "24 Saborna St",
+    "source": "https://visitplovdiv.com/en/node/576",
+    "detail": {
+      "en": "From the yard, look for the bell tower and icon paintings associated with the Bulgarian Revival.",
+      "bg": "От двора потърсете камбанарията, а в храма разгледайте възрожденските икони.",
+      "zh": "先在庭院里找钟楼，进殿后再看保加利亚复兴时期的圣像画。"
+    },
+    "coords": [
+      42.149749,
+      24.75294
+    ],
+    "rating": [
+      3.2,
+      96
+    ],
+    "photo": "/gallery/plovdiv/constantine-helena-church.webp"
+  },
+  {
+    "slug": "assumption-cathedral",
+    "kind": "church",
+    "names": {
+      "en": "Holy Assumption Cathedral",
+      "bg": "Катедрален храм „Успение Богородично“",
+      "zh": "圣母安息主教座堂"
+    },
+    "address": "6 Saborna St",
+    "source": "https://visitplovdiv.com/en/node/580",
+    "detail": {
+      "en": "Pause on the uphill approach for a view of the bell tower before entering the cathedral courtyard.",
+      "bg": "Спрете на изкачването за гледка към камбанарията, преди да влезете в двора на катедралата.",
+      "zh": "沿上坡路前行时先停下来看看钟楼，再进入主教座堂的庭院。"
+    },
+    "coords": [
+      42.147749,
+      24.750405
+    ],
+    "rating": [
+      3.0,
+      22
+    ],
+    "photo": "/gallery/plovdiv/assumption-cathedral.webp"
+  },
+  {
+    "slug": "st-paraskeva-church",
+    "kind": "church",
+    "names": {
+      "en": "St Paraskeva Church",
+      "bg": "Храм „Света Петка“",
+      "zh": "圣帕拉斯凯娃教堂"
+    },
+    "address": "Petko D. Petkov St",
+    "source": "https://visitplovdiv.com/en/node/687",
+    "detail": {
+      "en": "Use the Bulgarian name Света Петка in navigation and pause in the courtyard to take in the facade and bell tower.",
+      "bg": "В навигацията потърсете „Света Петка“ и спрете в двора за поглед към фасадата и камбанарията.",
+      "zh": "导航时可搜索保加利亚语「Света Петка」，到院内再看教堂立面和钟楼。"
+    },
+    "coords": [
+      42.146392,
+      24.753376
+    ],
+    "rating": [
+      3.8,
+      13
+    ],
+    "photo": "/gallery/plovdiv/st-paraskeva-church.webp"
+  },
+  {
+    "slug": "imaret-mosque",
+    "kind": "mosque",
+    "names": {
+      "en": "Imaret Mosque",
+      "bg": "Имарет джамия",
+      "zh": "伊马雷特清真寺"
+    },
+    "address": "Han Kubrat St",
+    "source": "https://visitplovdiv.com/en/node/595",
+    "detail": {
+      "en": "Look up at the brickwork on the minaret and leave the entrance clear for worshippers.",
+      "bg": "Погледнете тухлената зидария на минарето и оставете входа свободен за богомолците.",
+      "zh": "抬头细看宣礼塔的砖纹，停留时给前来礼拜的人留出入口。"
+    },
+    "coords": [
+      42.152423,
+      24.74667
+    ],
+    "rating": [
+      3.5,
+      119
+    ],
+    "photo": "/gallery/plovdiv/imaret-mosque.webp"
+  },
+  {
+    "slug": "eastern-gate",
+    "kind": "outdoor",
+    "names": {
+      "en": "Eastern Gate of Philippopolis",
+      "bg": "Източна порта на Филипопол",
+      "zh": "菲利波波利斯东门遗址"
+    },
+    "address": "Tsar Boris III Obedinitel Blvd",
+    "source": "https://visitplovdiv.com/en/node/527",
+    "detail": {
+      "en": "Look along the line of the ancient street to see how the roadway and gate fit together.",
+      "bg": "Погледнете по оста на античната улица, за да видите връзката между пътя и портата.",
+      "zh": "沿古街轴线看过去，就能看出道路与城门如何相接。"
+    },
+    "coords": [
+      42.148707,
+      24.755816
+    ],
+    "rating": [
+      3.8,
+      21
+    ],
+    "photo": "/gallery/plovdiv/eastern-gate.webp"
+  },
+  {
+    "slug": "childrens-railway",
+    "kind": "ticket",
+    "names": {
+      "en": "Children’s Railway",
+      "bg": "Детска железница",
+      "zh": "普罗夫迪夫儿童铁路"
+    },
+    "address": "Youth Hill, Plovdiv",
+    "source": "https://visitplovdiv.com/en/node/691",
+    "detail": {
+      "en": "Go to the Pioner departure station and plan around a scheduled train through the park on Youth Hill.",
+      "bg": "Отидете до началната гара „Пионер“ и съобразете разходката с часа на влакчето през Младежкия хълм.",
+      "zh": "先到「先锋」出发站看发车时间，再安排穿过青年山公园的小火车行程。"
+    },
+    "coords": [
+      42.135103,
+      24.731016
+    ],
+    "rating": [
+      3.3,
+      1296
+    ],
+    "photo": "/gallery/plovdiv/childrens-railway.webp"
+  },
+  {
+    "slug": "city-art-gallery",
+    "kind": "art",
+    "names": {
+      "en": "City Art Gallery – Bulgarian Art",
+      "bg": "Градска художествена галерия – Българско изкуство",
+      "zh": "市立美术馆保加利亚艺术展"
+    },
+    "address": "14A Saborna St",
+    "source": "https://visitplovdiv.com/en/node/2844",
+    "detail": {
+      "en": "Follow the permanent collection from earlier Bulgarian painting toward the modern galleries and compare their subjects and styles.",
+      "bg": "Проследете постоянната експозиция от по-ранната българска живопис към модерните зали и сравнете темите и стиловете.",
+      "zh": "从较早的保加利亚绘画一路看到现代展厅，比较不同时期的题材和画法。"
+    },
+    "photo": "/gallery/plovdiv/city-art-gallery.webp"
+  },
+  {
+    "slug": "georgi-bozhilov-gallery",
+    "kind": "art",
+    "names": {
+      "en": "Georgi Bozhilov Gallery",
+      "bg": "Експозиция „Георги Божилов – Слона“",
+      "zh": "格奥尔基·博日洛夫美术馆"
+    },
+    "address": "1 Knyaz Tseretelev St",
+    "source": "https://visitplovdiv.com/en/node/9309",
+    "detail": {
+      "en": "Follow the changes in drawing, colour and composition across the paintings of the artist known locally as Slona.",
+      "bg": "Проследете промените в рисунъка, цвета и композицията в творбите на художника, известен като Слона.",
+      "zh": "这座展馆聚焦当地人称为「大象」的画家，慢慢比较作品里的线条、用色和构图。"
+    },
+    "photo": "/gallery/plovdiv/georgi-bozhilov-gallery.webp"
+  },
+  {
+    "slug": "plovdiv-drama-theatre",
+    "kind": "ticket",
+    "names": {
+      "en": "Plovdiv Drama Theatre",
+      "bg": "Драматичен театър Пловдив",
+      "zh": "普罗夫迪夫话剧院"
+    },
+    "address": "38 Knyaz Alexander I St",
+    "source": "https://visitplovdiv.com/en/node/2859",
+    "detail": {
+      "en": "Check what is on before walking the main pedestrian street, and allow time to find the performance entrance on your ticket.",
+      "bg": "Вижте програмата, преди да тръгнете по Главната, и оставете време да намерите входа за залата на билета.",
+      "zh": "沿主步行街出发前先看剧目，持票到场时留出时间找对应的演出入口。"
+    },
+    "coords": [
+      42.145154,
+      24.749064
+    ],
+    "photo": "/gallery/plovdiv/plovdiv-drama-theatre.webp"
+  },
+  {
+    "slug": "international-fair",
+    "kind": "ticket",
+    "names": {
+      "en": "International Fair Plovdiv",
+      "bg": "Международен панаир Пловдив",
+      "zh": "普罗夫迪夫国际会展中心"
+    },
+    "address": "37 Tsar Boris III Obedinitel Blvd",
+    "source": "https://visitplovdiv.com/en/node/302",
+    "detail": {
+      "en": "Check the exhibition hall and gate on the event programme before crossing the Maritsa.",
+      "bg": "Проверете павилиона и входа в програмата на събитието, преди да прекосите Марица.",
+      "zh": "过马里查河前先看活动安排，记下展馆编号和入口。"
+    },
+    "photo": "/gallery/plovdiv/international-fair.webp"
+  },
+  {
+    "slug": "encho-pironkov-gallery",
+    "kind": "art",
+    "names": {
+      "en": "Encho Pironkov Gallery",
+      "bg": "Експозиция „Енчо Пиронков“",
+      "zh": "恩乔·皮龙科夫美术馆"
+    },
+    "address": "1 Vasil Kanchev St",
+    "source": "https://visitplovdiv.com/en/node/2847",
+    "detail": {
+      "en": "Look for the bold blocks of colour and the way figures occupy the picture surface in Pironkov’s work.",
+      "bg": "Потърсете ярките цветни полета и начина, по който фигурите заемат повърхността на картината в творбите на Пиронков.",
+      "zh": "看皮龙科夫作品时，留意醒目的色块和人物在整个画面中的位置。"
+    },
+    "photo": "/gallery/plovdiv/encho-pironkov-gallery.webp"
+  },
+  {
+    "slug": "icons-gallery",
+    "kind": "art",
+    "names": {
+      "en": "Icons Gallery",
+      "bg": "Постоянна експозиция „Икони“",
+      "zh": "普罗夫迪夫圣像画馆"
+    },
+    "address": "22 Saborna St",
+    "source": "https://visitplovdiv.com/en/node/2845",
+    "detail": {
+      "en": "Compare the gilding, inscriptions and poses across the icons, then visit the neighbouring church to see icons in a liturgical setting.",
+      "bg": "Сравнете позлатата, надписите и позите на иконите, а после вижте икони в богослужебна среда в съседния храм.",
+      "zh": "先比较展馆圣像画的金饰、题字和人物姿态，再到隔壁教堂看圣像画在礼拜空间中的摆放。"
+    },
+    "photo": "/gallery/plovdiv/icons-gallery.webp"
+  },
+  {
+    "slug": "tsanko-lavrenov-gallery",
+    "kind": "art",
+    "names": {
+      "en": "Tsanko Lavrenov and Mexican Art Gallery",
+      "bg": "Експозиции „Цанко Лавренов“ и „Мексиканско изкуство“",
+      "zh": "灿科·拉夫列诺夫与墨西哥艺术馆"
+    },
+    "address": "11 Artin Gidikov St",
+    "source": "https://visitplovdiv.com/en/node/2846",
+    "detail": {
+      "en": "See the Mexican prints and crafts before moving upstairs to Lavrenov’s densely composed townscapes.",
+      "bg": "Разгледайте мексиканските графики и занаяти, после се качете при наситените градски пейзажи на Лавренов.",
+      "zh": "先看墨西哥版画和手工艺品，再上楼看拉夫列诺夫层次密集的城市风景画。"
+    },
+    "photo": "/gallery/plovdiv/tsanko-lavrenov-gallery.webp"
+  },
+  {
+    "slug": "stambolyan-house",
+    "kind": "old",
+    "names": {
+      "en": "Stambolyan House – Dimitar Kirov Gallery",
+      "bg": "Къща Стамболян – експозиция „Димитър Киров“",
+      "zh": "斯坦博良宅邸与迪米塔尔·基罗夫美术馆"
+    },
+    "address": "15 Kiril Nektariev St",
+    "source": "https://visitplovdiv.com/en/node/2849",
+    "detail": {
+      "en": "Take in the old house before comparing the textures and colours of Kirov’s twentieth-century paintings inside.",
+      "bg": "Разгледайте старата къща, преди да сравните фактурите и цветовете в живописта на Киров от XX век.",
+      "zh": "先看老宅的形制，再进馆比较基罗夫20世纪绘画作品的肌理与色彩。"
+    },
+    "coords": [
+      42.148846,
+      24.753411
+    ],
+    "photo": "/gallery/plovdiv/stambolyan-house.webp",
+    "hours": [
+      "mo-sa",
+      "09:00–17:30",
+      "09:30–18:00",
+      "13:00–13:30"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "rowing-canal",
+    "kind": "outdoor",
+    "names": {
+      "en": "Plovdiv Rowing Canal",
+      "bg": "Гребен канал Пловдив",
+      "zh": "普罗夫迪夫赛艇运河"
+    },
+    "address": "Yasna Polyana St",
+    "source": "https://visitplovdiv.com/en/node/690",
+    "detail": {
+      "en": "Follow one bank for open water views and use the bridges to choose a longer loop or a shorter return walk.",
+      "bg": "Вървете по единия бряг за открита гледка към водата и използвайте мостовете за по-дълъг кръг или кратко връщане.",
+      "zh": "沿一侧岸线走，可一路看开阔水面，再按体力选桥过河绕行或原路返回。"
+    },
+    "coords": [
+      42.143909,
+      24.707117
+    ],
+    "rating": [
+      3.7,
+      44
+    ],
+    "photo": "/gallery/plovdiv/rowing-canal.webp"
+  },
+  {
+    "slug": "lamartin-house",
+    "kind": "exterior",
+    "names": {
+      "en": "Lamartine House",
+      "bg": "Къща „Ламартин“",
+      "zh": "拉马丁故居"
+    },
+    "address": "19 Knyaz Tseretelev St",
+    "source": "https://visitplovdiv.com/en/node/679",
+    "detail": {
+      "en": "See how the corner house projects over the slope where the French writer Lamartine stayed in 1833.",
+      "bg": "Вижте как ъгловата къща надвисва над склона, където френският писател Ламартин е отседнал през 1833 г.",
+      "zh": "从坡道看外挑的转角老宅，法国作家拉马丁于1833年曾在这里下榻。"
+    },
+    "coords": [
+      42.147353,
+      24.752588
+    ],
+    "rating": [
+      3.4,
+      650
+    ],
+    "photo": "/gallery/plovdiv/lamartin-house.webp"
+  },
+  {
+    "slug": "ivan-vazov-library",
+    "kind": "exterior",
+    "names": {
+      "en": "Ivan Vazov National Library",
+      "bg": "Народна библиотека „Иван Вазов“",
+      "zh": "伊万·瓦佐夫国家图书馆"
+    },
+    "address": "17 Avksentiy Veleshki St",
+    "source": "https://visitplovdiv.com/en/node/636",
+    "detail": {
+      "en": "Walk over from the garden to see the library, and check its cultural calendar if you want to visit an exhibition.",
+      "bg": "Минете от градината до библиотеката и погледнете културния календар, ако искате да посетите изложба.",
+      "zh": "从花园步行到图书馆看建筑，想参观展览时可先查馆方文化活动日程。"
+    },
+    "coords": [
+      42.139446,
+      24.746044
+    ],
+    "photo": "/gallery/plovdiv/ivan-vazov-library.webp"
+  },
+  {
+    "slug": "zlatyu-boyadzhiev-gallery",
+    "kind": "old",
+    "names": {
+      "en": "Zlatyu Boyadzhiev Gallery",
+      "bg": "Галерия „Златю Бояджиев“",
+      "zh": "兹拉秋·博亚吉耶夫美术馆"
+    },
+    "address": "18 Saborna St",
+    "source": "https://visitplovdiv.com/en/node/532",
+    "detail": {
+      "en": "Inside Dr Chomakov’s house, compare the large village scenes and portraits to see how the painter handles groups and individual faces.",
+      "bg": "В къщата на д-р Чомаков сравнете големите селски сцени и портретите, за да видите как художникът рисува групи и отделни лица.",
+      "zh": "在乔马科夫医生故居里对照大型乡村画与单人肖像，看画家怎样描绘人群和一张张脸。"
+    },
+    "coords": [
+      42.149185,
+      24.752634
+    ],
+    "rating": [
+      3.6,
+      24
+    ],
+    "photo": "/gallery/plovdiv/zlatyu-boyadzhiev-gallery.webp",
+    "hours": [
+      "tu-su",
+      "09:00–17:30",
+      "09:30–18:00",
+      "13:00–13:30"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "eirene-mosaics",
+    "kind": "old",
+    "names": {
+      "en": "Eirene Mosaics at Trakart",
+      "bg": "Мозайки „Ейрене“ в Тракарт",
+      "zh": "特拉卡特艾瑞涅马赛克展馆"
+    },
+    "address": "Archaeological underpass, Tsar Boris III Obedinitel Blvd",
+    "source": "https://visitplovdiv.com/en/node/526",
+    "detail": {
+      "en": "Look for the mosaic portrait of Eirene and follow the surrounding floor panels to see how the late-antique residence was decorated.",
+      "bg": "Потърсете мозаечния портрет на Ейрене и проследете съседните пана, за да видите украсата на късноантичния дом.",
+      "zh": "先找艾瑞涅的马赛克头像，再沿周围的拼花地板看晚期古代宅邸如何装饰。"
+    },
+    "coords": [
+      42.145188,
+      24.751741
+    ],
+    "rating": [
+      3.3,
+      519
+    ],
+    "photo": "/gallery/plovdiv/eirene-mosaics.webp"
+  },
+  {
+    "slug": "st-nedelya-church",
+    "kind": "church",
+    "names": {
+      "en": "Saint Nedelya Church",
+      "bg": "Храм „Света Неделя“",
+      "zh": "圣内德利娅教堂"
+    },
+    "address": "40 P. R. Slaveykov St",
+    "source": "https://visitplovdiv.com/en/node/578",
+    "detail": {
+      "en": "Look up at the four-tier bell tower and pair a visit with the Eastern Gate on the lower side of the Old Town.",
+      "bg": "Погледнете четириетажната камбанария и съчетайте посещението с Източната порта в ниската част на Стария град.",
+      "zh": "抬头看四层钟楼，之后可沿老城下坡去看东门遗址。"
+    },
+    "coords": [
+      42.149594,
+      24.754844
+    ],
+    "rating": [
+      3.4,
+      661
+    ],
+    "photo": "/gallery/plovdiv/st-nedelya-church.webp"
+  },
+  {
+    "slug": "roman-odeon",
+    "kind": "old",
+    "names": {
+      "en": "Ancient Odeon of Philippopolis",
+      "bg": "Античен Одеон",
+      "zh": "罗马小剧场"
+    },
+    "address": "Gen. Gurko St",
+    "source": "https://visitplovdiv.com/en/node/525",
+    "coords": [
+      42.14349,
+      24.750311
+    ],
+    "rating": [
+      3.6,
+      67
+    ],
+    "photo": "/gallery/plovdiv/roman-odeon.webp",
+    "hours": [
+      "tu-su",
+      "09:00–18:00",
+      "",
+      "13:00–14:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "roman-stadium",
+    "kind": "old",
+    "names": {
+      "en": "Ancient Stadium of Philippopolis",
+      "bg": "Античен стадион на Филипопол",
+      "zh": "罗马体育场"
+    },
+    "address": "Dzhumaya Sq",
+    "source": "https://visitplovdiv.com/en/node/523",
+    "coords": [
+      42.147536,
+      24.748075
+    ],
+    "rating": [
+      3.3,
+      652
+    ],
+    "photo": "/gallery/plovdiv/roman-stadium.webp",
+    "hours": [
+      "daily",
+      "09:00–17:30",
+      "09:30–18:00",
+      "12:30–13:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "dzhumaya-mosque",
+    "kind": "mosque",
+    "names": {
+      "en": "Dzhumaya Mosque",
+      "bg": "Джумая джамия",
+      "zh": "朱马亚清真寺"
+    },
+    "address": "Dzhumaya Sq",
+    "source": "https://visitplovdiv.com/en/node/598",
+    "coords": [
+      42.148091,
+      24.748208
+    ],
+    "rating": [
+      3.3,
+      13
+    ],
+    "photo": "/gallery/plovdiv/dzhumaya-mosque.webp"
+  },
+  {
+    "slug": "old-town",
+    "kind": "old",
+    "names": {
+      "en": "Old Town of Plovdiv",
+      "bg": "Старинен Пловдив",
+      "zh": "普罗夫迪夫老城"
+    },
+    "address": "Saborna St",
+    "source": "https://visitplovdiv.com/en/node/676",
+    "coords": [
+      42.149769,
+      24.751738
+    ],
+    "rating": [
+      3.5,
+      384
+    ],
+    "photo": "/gallery/plovdiv/old-town.webp"
+  },
+  {
+    "slug": "natural-history-museum",
+    "kind": "museum",
+    "names": {
+      "en": "Natural History Museum",
+      "bg": "Регионален природонаучен музей",
+      "zh": "自然历史博物馆"
+    },
+    "address": "34 Hristo G. Danov St",
+    "source": "https://visitplovdiv.com/en/node/842",
+    "coords": [
+      42.149038,
+      24.742729
+    ],
+    "rating": [
+      4.2,
+      13
+    ],
+    "photo": "/gallery/plovdiv/natural-history-museum.webp"
+  },
+  {
+    "slug": "sahat-tepe-clock-tower",
+    "kind": "outdoor",
+    "names": {
+      "en": "Sahat Tepe Clock Tower",
+      "bg": "Часовникова кула на Сахат тепе",
+      "zh": "萨哈特山钟楼"
+    },
+    "address": "Sahat Tepe",
+    "source": "https://visitplovdiv.com/en/node/828",
+    "coords": [
+      42.145859,
+      24.747008
+    ],
+    "rating": [
+      3.6,
+      5
+    ],
+    "photo": "/gallery/plovdiv/sahat-tepe-clock-tower.webp"
+  },
+  {
+    "slug": "ancient-theatre",
+    "kind": "old",
+    "names": {
+      "en": "Ancient Theatre of Philippopolis",
+      "bg": "Античен театър на Филипопол",
+      "zh": "菲利波波利斯古剧场"
+    },
+    "address": "4 Tsar Ivaylo St",
+    "source": "https://visitplovdiv.com/en/node/522",
+    "coords": [
+      42.147021,
+      24.751162
+    ],
+    "rating": [
+      3.5,
+      202
+    ],
+    "photo": "/gallery/plovdiv/ancient-theatre.webp",
+    "hours": [
+      "daily",
+      "09:00–17:30",
+      "09:30–18:00",
+      "12:30–13:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "roman-forum",
+    "kind": "outdoor",
+    "names": {
+      "en": "Roman Forum of Philippopolis",
+      "bg": "Античен форум на Филипопол",
+      "zh": "菲利波波利斯罗马广场"
+    },
+    "address": "Central Sq",
+    "source": "https://visitplovdiv.com/en/node/524",
+    "coords": [
+      42.14349,
+      24.750311
+    ],
+    "rating": [
+      3.4,
+      1049
+    ],
+    "photo": "/gallery/plovdiv/roman-forum.webp"
+  },
+  {
+    "slug": "main-pedestrian-street",
+    "kind": "outdoor",
+    "names": {
+      "en": "Main Pedestrian Street",
+      "bg": "Главната улица",
+      "zh": "主步行街"
+    },
+    "address": "Knyaz Alexander I St",
+    "source": "https://visitplovdiv.com/en/node/723",
+    "coords": [
+      42.145605,
+      24.749064
+    ],
+    "rating": [
+      3.4,
+      354
+    ],
+    "photo": "/gallery/plovdiv/main-pedestrian-street.webp"
+  },
+  {
+    "slug": "kapana",
+    "kind": "outdoor",
+    "names": {
+      "en": "Kapana Creative District",
+      "bg": "Капана",
+      "zh": "卡帕纳创意街区"
+    },
+    "address": "Hristo Dyukmedzhiev St",
+    "source": "https://visitplovdiv.com/en/node/2984",
+    "rating": [
+      3.2,
+      217
+    ],
+    "photo": "/gallery/plovdiv/kapana.webp"
+  },
+  {
+    "slug": "bishops-basilica",
+    "kind": "old",
+    "names": {
+      "en": "Bishop’s Basilica of Philippopolis",
+      "bg": "Епископска базилика на Филипопол",
+      "zh": "菲利波波利斯主教巴西利卡"
+    },
+    "address": "2 Knyaginya Maria Luiza Blvd",
+    "source": "https://visitplovdiv.com/en/node/9437",
+    "coords": [
+      42.144179,
+      24.752955
+    ],
+    "rating": [
+      3.6,
+      18
+    ],
+    "photo": "/gallery/plovdiv/bishops-basilica.webp",
+    "hours": [
+      "daily",
+      "09:00–18:00"
+    ],
+    "tickets": "https://oldplovdiv.bg/en/tickets"
+  },
+  {
+    "slug": "central-square",
+    "kind": "outdoor",
+    "names": {
+      "en": "Central Square",
+      "bg": "Централен площад",
+      "zh": "中央广场"
+    },
+    "address": "Tsentralen Sq",
+    "source": "https://visitplovdiv.com/en/node/16115",
+    "photo": "/gallery/plovdiv/roman-forum.webp",
+    "photoSource": "https://visitplovdiv.com/en/node/524",
+    "photoAlt": {
+      "en": "Roman Forum ruins beside Central Square in Plovdiv",
+      "bg": "Римският форум до Централния площад в Пловдив",
+      "zh": "普罗夫迪夫中央广场旁的罗马广场遗址"
+    }
+  }
+]

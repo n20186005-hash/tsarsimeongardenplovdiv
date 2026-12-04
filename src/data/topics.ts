@@ -1,3 +1,5 @@
+import { nearbyTopics } from './plovdiv';
+
 // ============================================================
 // 专题页内容注册表（40 个主题）
 // 站点：tsarsimeongardenplovdiv.com
@@ -32,6 +34,7 @@ export type TopicDef = {
 const UPDATED = '2026-10-23';
 
 export const TOPICS: TopicDef[] = [
+  ...nearbyTopics,
   // ---------- 第一组：公园实用页 ----------
   {
     slug: 'singing-fountains',
@@ -3599,7 +3602,7 @@ export const TOPICS: TopicDef[] = [
         },
         {
           heading: 'Съвети',
-          answer: 'Носете удобни обувки, проверете програмата на фонтаните и часовете на музеите.',
+          body: 'Носете удобни обувки, проверете програмата на фонтаните и часовете на музеите.',
         },
       ],
       faq: [
@@ -4458,7 +4461,8 @@ export function topicLocales(slug: string): Locale[] {
 export function relatedTopics(slug: string, locale: string): TopicDef[] {
   const def = TOPICS.find((t) => t.slug === slug);
   if (!def) return [];
-  return TOPICS.filter(
+  const topics = TOPICS.filter(
     (t) => t.group === def.group && t.slug !== slug && t[locale as Locale]
   );
+  return def.group === 'nearby' && slug !== 'nearby' ? topics.slice(0, 7) : topics;
 }

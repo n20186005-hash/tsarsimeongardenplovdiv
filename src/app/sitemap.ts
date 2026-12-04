@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const page of pages) {
       const languages: Record<string, string> = {};
       for (const l of routing.locales) {
-        languages[l] = `${baseUrl}/${l}${page}`;
+        languages[HREFLANG[l]] = `${baseUrl}/${l}${page}`;
       }
       languages['x-default'] = `${baseUrl}/bg${page}`;
 
@@ -46,13 +46,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       languages[HREFLANG[l]] = `${baseUrl}/${l}/${t.slug}`;
     }
     languages['x-default'] = `${baseUrl}/${langs[0]}/${t.slug}`;
-    entries.push({
-      url: `${baseUrl}/${langs[0]}/${t.slug}`,
-      lastModified: new Date('2026-10-23'),
-      changeFrequency: 'monthly',
-      priority: 0.6,
-      alternates: { languages },
-    });
+    for (const locale of langs) {
+      entries.push({
+        url: `${baseUrl}/${locale}/${t.slug}`,
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        alternates: { languages },
+      });
+    }
   }
 
   return entries;

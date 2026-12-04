@@ -1,5 +1,7 @@
+import PlaceVisit from '@/components/PlaceVisit';
+import { getPlace, placeMap } from '@/data/plovdiv';
 import { siteConfig } from '@/config';
-import { relatedTopics, type TopicContent, type TopicGroup } from '@/data/topics';
+import { relatedTopics, type Locale, type TopicContent, type TopicGroup } from '@/data/topics';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
@@ -26,6 +28,9 @@ type Props = {
 export default function TopicPage({ locale, slug, content }: Props) {
   const base = siteConfig.baseUrl;
   const url = `${base}/${locale}/${slug}`;
+  const place = getPlace(slug);
+  const language = locale as Locale;
+  const placeId = `${base}/bg/${slug}#attraction`;
   const homeUrl = `${base}/${locale}`;
 
   const jsonLd = {
@@ -38,7 +43,7 @@ export default function TopicPage({ locale, slug, content }: Props) {
         name: content.title,
         description: content.description,
         inLanguage: locale === 'bg' ? 'bg-BG' : locale === 'zh' ? 'zh-CN' : 'en',
-        about: { '@id': `${base}/#attraction` },
+        about: { '@id': place ? placeId : `${base}/#attraction` },
         breadcrumb: { '@id': `${url}#breadcrumb` },
       },
       {
@@ -59,7 +64,16 @@ export default function TopicPage({ locale, slug, content }: Props) {
           },
         ],
       },
-      {
+      ...(place ? [{
+        '@type': 'TouristAttraction',
+        '@id': placeId,
+        name: place.names[language],
+        address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Plovdiv', addressCountry: 'BG' },
+        hasMap: placeMap(place),
+        ...(place.coords ? { geo: { '@type': 'GeoCoordinates', latitude: place.coords[0], longitude: place.coords[1] } } : {}),
+        ...(place.photo ? { image: `${base}${place.photo}` } : {}),
+      }] : []),
+      ...(content.faq.length ? [{
         '@type': 'FAQPage',
         '@id': `${url}#faq`,
         mainEntity: content.faq.map((f) => ({
@@ -67,7 +81,7 @@ export default function TopicPage({ locale, slug, content }: Props) {
           name: f.question,
           acceptedAnswer: { '@type': 'Answer', text: f.answer },
         })),
-      },
+      }] : []),
     ],
   };
 
@@ -77,22 +91,13 @@ export default function TopicPage({ locale, slug, content }: Props) {
     <>
       <Header />
       <main>
-        <article>
+        <article className="mx-auto max-w-4xl px-5 py-12 space-y-8 [&_h1]:text-4xl [&_h2]:text-2xl [&_h2]:mb-3 [&_a]:underline">
           <header>
             <h1>{content.title}</h1>
             <p>{content.intro}</p>
-            {content.updated && (
-              <p>
-                <small>
-                  {locale === 'bg'
-                    ? `Последна проверка: ${content.updated}`
-                    : locale === 'zh'
-                      ? `最近核实：${content.updated}`
-                      : `Last verified: ${content.updated}`}
-                </small>
-              </p>
-            )}
           </header>
+
+          <PlaceVisit slug={slug} locale={language} />
 
           {content.sections.map((s) => (
             <section key={s.heading}>

@@ -4,6 +4,7 @@ import { setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { siteConfig } from '@/config';
 import { getTopic, topicSlugsForLocale, topicLocales } from '@/data/topics';
+import { getPlace } from '@/data/plovdiv';
 import TopicPage from '@/components/TopicPage';
 
 export const dynamicParams = false;
@@ -41,10 +42,19 @@ export async function generateMetadata({
     languages['x-default'] = `${base}/${altLocales[0]}/${full}`;
   }
 
+  const place = getPlace(full);
   return {
     title: content.title,
     description: content.description,
     alternates: { canonical, languages },
+    ...(place?.photo && {
+      openGraph: {
+        title: content.title,
+        description: content.description,
+        url: canonical,
+        images: [{ url: `${base}${place.photo}` }],
+      },
+    }),
   };
 }
 

@@ -1,3 +1,4 @@
+import { getPlace } from '@/data/plovdiv';
 import { TOPICS, type TopicGroup } from '@/data/topics';
 
 const GROUP_ORDER: TopicGroup[] = ['park', 'food', 'nearby', 'routes', 'history'];
@@ -13,7 +14,7 @@ const GROUP_HEADING: Record<TopicGroup, Record<string, string>> = {
 export default function TopicLinks({ locale }: { locale: string }) {
   const groups = GROUP_ORDER.map((group) => ({
     group,
-    items: TOPICS.filter((t) => t.group === group && t[locale as 'bg' | 'en' | 'zh']),
+    items: TOPICS.filter((t) => t.group === group && (group !== 'nearby' || !getPlace(t.slug)?.detail) && t[locale as 'bg' | 'en' | 'zh']),
   })).filter((g) => g.items.length > 0);
 
   if (groups.length === 0) return null;
