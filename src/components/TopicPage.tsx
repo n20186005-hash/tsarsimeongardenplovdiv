@@ -1,5 +1,5 @@
 import PlaceVisit from '@/components/PlaceVisit';
-import { getPlace, placeMap } from '@/data/plovdiv';
+import { getPlace, nearbyCopy, placeMap, placeSchedule } from '@/data/plovdiv';
 import { siteConfig } from '@/config';
 import { relatedTopics, type Locale, type TopicContent, type TopicGroup } from '@/data/topics';
 import Header from '@/components/Header';
@@ -30,6 +30,7 @@ export default function TopicPage({ locale, slug, content }: Props) {
   const url = `${base}/${locale}/${slug}`;
   const place = getPlace(slug);
   const language = locale as Locale;
+  const schedule = place && placeSchedule(place, language);
   const placeId = `${base}/bg/${slug}#attraction`;
   const homeUrl = `${base}/${locale}`;
 
@@ -94,7 +95,14 @@ export default function TopicPage({ locale, slug, content }: Props) {
         <article className="mx-auto max-w-4xl px-5 py-12 space-y-8 [&_h1]:text-4xl [&_h2]:text-2xl [&_h2]:mb-3 [&_a]:underline">
           <header>
             <h1>{content.title}</h1>
-            <p>{content.intro}</p>
+            <p>{place?.guide?.[language] ? place.address : content.intro}</p>
+            {place?.guide?.[language] && (
+              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                {place.rating && <span>{nearbyCopy[language].labels[8]} · {place.rating[0]}/5 ({place.rating[1]})</span>}
+                {schedule && <span>{schedule.summary}</span>}
+                <a href={placeMap(place)}>{nearbyCopy[language].labels[6]}</a>
+              </div>
+            )}
           </header>
 
           <PlaceVisit slug={slug} locale={language} />

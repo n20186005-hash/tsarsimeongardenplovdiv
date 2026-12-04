@@ -72,6 +72,7 @@ type Place = {
   address: string;
   source: string;
   detail?: Record<Locale, string>;
+  guide?: Record<Locale, { history: string; walk: string }>;
   coords?: number[];
   rating?: number[];
   photo?: string;
@@ -109,18 +110,58 @@ export function placeManager(place: Place, locale: Locale) {
   if (['central-square', 'kapana', 'main-pedestrian-street', 'childrens-railway', 'rowing-canal'].includes(place.slug)) {
     return municipal[locale];
   }
+  if (place.slug === 'hisar-kapia' || place.slug === 'eastern-gate') return municipal[locale];
+  if (place.kind === 'mosque') return { en: 'Regional Mufti’s Office – Plovdiv', bg: 'Районно мюфтийство – Пловдив', zh: '普罗夫迪夫地区穆夫提办公室' }[locale];
+  if (['plovdiv-drama-theatre', 'international-fair', 'ivan-vazov-library'].includes(place.slug)) return place.names[locale];
   return copy[locale].kind[place.kind];
 }
 
 const locales = ['bg', 'en', 'zh'] as const;
 export const nearbyCopy = copy;
 
+export const guideLabels = {
+  en: {
+    about: (name: string) => `About ${name}`,
+    manager: (name: string) => `Visitor arrangements are handled by ${name}.`,
+    district: 'The house is part of the Ancient Plovdiv architectural reserve. See it from the public street.',
+    walk: 'On foot and where to take photos',
+    inside: 'What to look for',
+    historyQuestion: 'What is the story behind this site?',
+    photoQuestion: 'How should I walk around and where can I take photos?',
+    choices: 'Museums, old houses and Roman remains',
+    browse: 'See all nearby sights',
+  },
+  bg: {
+    about: (name: string) => `За обекта: ${name}`,
+    manager: (name: string) => `Посещенията се организират от ${name}.`,
+    district: 'Къщата е в архитектурния резерват „Старинен Пловдив“. Разгледайте я от обществената улица.',
+    walk: 'Пешеходен маршрут и места за снимки',
+    inside: 'Какво да разгледате',
+    historyQuestion: 'Каква е историята на обекта?',
+    photoQuestion: 'Откъде да мина и къде да снимам?',
+    choices: 'Музеи, старинни къщи и римски останки',
+    browse: 'Всички забележителности наблизо',
+  },
+  zh: {
+    about: (name: string) => `关于${name}`,
+    manager: (name: string) => `此处由${name}负责日常管理或参观安排。`,
+    district: '这座宅邸位于普罗夫迪夫老城建筑保护区，可以沿公共街道欣赏外观。',
+    walk: '步行游览与拍照机位',
+    inside: '参观时看什么',
+    historyQuestion: '这个地方有什么历史？',
+    photoQuestion: '怎么步行游览，在哪里拍照？',
+    choices: '从花园出发，逛博物馆、老宅和古罗马遗址。',
+    browse: '查看全部周边景点',
+  },
+};
+
+
 export function getPlace(slug: string) {
   return places.find((place) => `nearby/${place.slug}` === slug);
 }
 
 export function placeMap(place: Place) {
-  const query = [place.names.bg, place.address, 'Plovdiv, Bulgaria'].join(', ');
+  const query = [place.names.bg, place.address, 'Пловдив, България'].join(', ');
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
@@ -161,12 +202,14 @@ function createContent(place: Place, locale: Locale): TopicContent {
   const detail = place.detail![locale];
   const name = place.names[locale];
   const access = placeAccess(place, locale);
+  const guide = place.guide?.[locale];
+  const labels = guideLabels[locale];
   return {
     title: text.title(name),
     description: detail,
     intro: detail,
     sections: [],
-    faq: text.questions.map((question, index) => ({
+    faq: [...text.questions.map((question, index) => ({
       question,
       answer: [
         detail,
@@ -175,7 +218,10 @@ function createContent(place: Place, locale: Locale): TopicContent {
         `${name} · ${place.address}`,
         text.review,
       ][index],
-    })),
+    })), ...(guide ? [
+      { question: labels.historyQuestion, answer: guide.history },
+      { question: labels.photoQuestion, answer: guide.walk },
+    ] : [])],
   };
 }
 

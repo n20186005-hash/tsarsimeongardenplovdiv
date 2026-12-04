@@ -1,4 +1,4 @@
-import { getPlace, nearbyCopy, placeAccess, placeDirections, placeManager, placeMap, placeSchedule } from '@/data/plovdiv';
+import { getPlace, guideLabels, nearbyCopy, placeAccess, placeDirections, placeManager, placeMap, placeSchedule } from '@/data/plovdiv';
 import type { Locale } from '@/data/topics';
 
 export default function PlaceVisit({ slug, locale }: { slug: string; locale: Locale }) {
@@ -9,6 +9,9 @@ export default function PlaceVisit({ slug, locale }: { slug: string; locale: Loc
   const manager = placeManager(place, locale);
   const schedule = placeSchedule(place, locale);
   const mapUrl = placeMap(place);
+  const labels = guideLabels[locale];
+  const guide = place.guide?.[locale];
+  const name = place.names[locale];
 
   return (
     <>
@@ -20,6 +23,14 @@ export default function PlaceVisit({ slug, locale }: { slug: string; locale: Loc
           <figcaption className="text-sm"><a href={place.photoSource ?? place.source}>{place.photoCredit ?? credit}</a></figcaption>
         </figure>
       )}
+      {guide && (
+        <section className="rounded-xl border p-5" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+          <h2>{labels.about(name)}</h2>
+          <p>{manager ? labels.manager(manager) : labels.district}</p>
+          <p className="mt-3">{guide.history}</p>
+          <p className="mt-2"><a href={place.source}>{source}</a></p>
+        </section>
+      )}
       <section>
         <h2>{info}</h2>
         <dl className="grid gap-3">
@@ -29,6 +40,14 @@ export default function PlaceVisit({ slug, locale }: { slug: string; locale: Loc
         </dl>
         <p><a href={place.source}>{source}</a></p>
       </section>
+      {guide && (
+        <section>
+          <h2>{labels.inside}</h2>
+          <p>{place.detail?.[locale]}</p>
+          <h2 className="mt-6">{labels.walk}</h2>
+          <p>{guide.walk}</p>
+        </section>
+      )}
       <section>
         <h2>{directions}</h2>
         <ol className="list-decimal pl-5">

@@ -29,7 +29,21 @@
       "09:30–18:00",
       "13:00–13:30"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The early nineteenth-century house took its name from its last owner, merchant Luka Balabanov. The two floors are organized around halls on perpendicular axes, an unusual solution for a home.",
+        "walk": "Enter from Konstantin Stoilov Street and work from the courtyard to the reception hall. Photograph the projecting upper storey from the far edge of the courtyard."
+      },
+      "bg": {
+        "history": "Къщата от началото на XIX век носи името на последния си собственик, търговеца Лука Балабанов. Салоните на двата етажа са разположени по перпендикулярни оси.",
+        "walk": "Влезте от ул. „Константин Стоилов“ и преминете от двора към салона. Снимайте издадения горен етаж от отсрещния край на двора."
+      },
+      "zh": {
+        "history": "这座19世纪初的宅邸以最后一任业主商人卢卡·巴拉巴诺夫命名。两层大厅的轴线彼此垂直，在民居里并不常见。",
+        "walk": "从康斯坦丁·斯托伊洛夫街入院，再看接待厅。站到院子对角，取景时把外挑的上层一并拍入。"
+      }
+    }
   },
   {
     "slug": "hindliyan-house",
@@ -61,7 +75,21 @@
       "09:30–18:00",
       "12:30–13:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "Stepan Hindliyan’s trading journeys reached India. The merchant’s family home retains its symmetrical plan and a private steam bath set within the domestic rooms.",
+        "walk": "Turn into Artin Gidikov Street, start with the blue facade and finish at the bath. From the courtyard, step back until both wings fit in the frame."
+      },
+      "bg": {
+        "history": "Търговията отвеждала Степан Хиндлиян до Индия. Домът на семейството е запазил симетричния си план и частната парна баня.",
+        "walk": "Завийте по ул. „Артин Гидиков“, разгледайте синята фасада и завършете при банята. Отстъпете в двора, за да обхванете двете крила в кадър."
+      },
+      "zh": {
+        "history": "商人斯捷潘的贸易足迹远至印度。家宅保留对称布局，还有藏在居住空间里的私用蒸汽浴室。",
+        "walk": "转入阿尔廷·吉迪科夫街，先看蓝色立面，最后看浴室。拍照时退到院内，把两翼同时收入画面。"
+      }
+    }
   },
   {
     "slug": "nedkovich-house",
@@ -93,7 +121,21 @@
       "09:30–18:00",
       "12:30–13:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The central hall opens into rooms with furnishings and family possessions. Look for the Kotel carpets commissioned for the house and compare them with the Chiprovtsi examples.",
+        "walk": "Enter from Tsanko Lavrenov Street, then take the rooms in pairs on either side of the hall. Shoot the facade from a courtyard corner to keep the garden in frame."
+      },
+      "bg": {
+        "history": "Централният салон води към стаи с мебели и семейни вещи. Сравнете поръчаните за дома котленски килими с образците от Чипровци.",
+        "walk": "Влезте от ул. „Цанко Лавренов“ и разгледайте стаите от двете страни на салона. Снимайте фасадата от ъгъла на двора с част от градината в кадър."
+      },
+      "zh": {
+        "history": "中央大厅两侧保留着家具及家族物件。留意主人为宅邸定制的科泰尔地毯，可与奇普罗夫齐地毯放在一起比较。",
+        "walk": "从灿科·拉夫列诺夫街进入，按大厅两侧依次参观。从院角拍立面时可带入一段花园。"
+      }
+    }
   },
   {
     "slug": "klianti-house",
@@ -125,7 +167,21 @@
       "09:30–18:00",
       "13:00–13:30"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "This mid-eighteenth-century house preserves an earlier, asymmetrical Plovdiv layout. The painted wall niches and ceilings survived a restoration completed in 2017.",
+        "walk": "Approach on Todor Samodumov Street, then look for the asymmetry before going upstairs. From the lane, include the slope and the silhouette of the projecting storey."
+      },
+      "bg": {
+        "history": "Къщата от средата на XVIII век пази ранния асиметричен пловдивски план. Изписаните ниши и тавани са възстановени при реставрацията, завършила през 2017 г.",
+        "walk": "Приближете по ул. „Тодор Самодумов“ и потърсете асиметрията, преди да се качите. Снимайте от улицата, като включите наклона и еркера."
+      },
+      "zh": {
+        "history": "这座18世纪中叶的老宅保留早期普罗夫迪夫民居的不对称布局，彩绘壁龛和天花板于2017年完成修复。",
+        "walk": "沿托多尔·萨莫杜莫夫街靠近，先看外形再上楼。街巷里可把斜坡和外挑楼层一同入镜。"
+      }
+    }
   },
   {
     "slug": "hristo-danov-house",
@@ -150,7 +206,21 @@
       3.6,
       8
     ],
-    "photo": "/gallery/plovdiv/hristo-danov-house.webp"
+    "photo": "/gallery/plovdiv/hristo-danov-house.webp",
+    "guide": {
+      "en": {
+        "history": "Hristo Danov helped organize Bulgarian book publishing. The exhibition pairs schoolbooks and maps with letters and personal objects from the publishing trade.",
+        "walk": "Find the house on Mitropolit Paisiy Street. Start with the textbooks and finish with the maps. Photograph the decorated entrance from a corner of the courtyard."
+      },
+      "bg": {
+        "history": "Христо Данов поставя основите на организираното книгоиздаване в България. Експозицията съчетава учебници и карти с писма и лични вещи.",
+        "walk": "Потърсете къщата на ул. „Митрополит Паисий“. Започнете с учебниците и завършете с картите. Снимайте украсения вход от ъгъла на двора."
+      },
+      "zh": {
+        "history": "赫里斯托·达诺夫推动了保加利亚出版业的成形。展馆用课本、地图、书信和个人物件还原印刷出版的日常。",
+        "walk": "从米特罗波利特·派西街找入口，先看课本再看地图。院角适合拍带装饰的门廊。"
+      }
+    }
   },
   {
     "slug": "hippocrates-pharmacy",
@@ -182,7 +252,21 @@
       "09:30–18:00",
       "12:30–13:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "A pharmacy operated in Dr Sotir Antoniadi’s house from 1872 to 1947. Look at the storage containers and preparing tools together to see how ingredients became remedies.",
+        "walk": "Walk up Saborna Street to number 16. Follow the counter to the preparation equipment, then photograph the overhanging facade from the opposite side of the lane."
+      },
+      "bg": {
+        "history": "От 1872 до 1947 г. в дома на д-р Сотир Антониади е действала аптека. Съдовете и инструментите показват как суровините се превръщали в лекарства.",
+        "walk": "Изкачете ул. „Съборна“ до №16. От тезгяха продължете към уредите за приготвяне, после снимайте еркера от отсрещната страна."
+      },
+      "zh": {
+        "history": "1872至1947年，索蒂尔·安托尼亚迪医生的宅邸里经营着一间药房。把盛装原料的容器和配药工具放在一起看，能读懂药品的制作流程。",
+        "walk": "沿萨博尔纳街上坡到16号，从柜台看到配药器具，出门后在巷子对侧拍外挑立面。"
+      }
+    }
   },
   {
     "slug": "hisar-kapia",
@@ -207,7 +291,21 @@
       3.7,
       14
     ],
-    "photo": "/gallery/plovdiv/hisar-kapia.webp"
+    "photo": "/gallery/plovdiv/hisar-kapia.webp",
+    "guide": {
+      "en": {
+        "history": "Later merchants’ houses grew around this eastern gate of the fortified hill. Look for how alternating brick and stone define the arch under the overhanging buildings.",
+        "walk": "Approach beside the Church of Constantine and Helena, walk through the arch and look back from the Georgiadi House side. Keep clear of the narrow passage for the photo."
+      },
+      "bg": {
+        "history": "Около източната порта на укрепения хълм по-късно израстват търговски къщи. Редовете от тухли и камък очертават арката под еркерите.",
+        "walk": "Приближете откъм храма „Св. св. Константин и Елена“, минете под арката и погледнете назад откъм къща Георгиади. За снимка оставете прохода свободен."
+      },
+      "zh": {
+        "history": "城门曾是山上防御体系的东门，后来周边建起商人宅邸。抬头看外挑房屋下方，拱门由交替的砖石层勾出轮廓。",
+        "walk": "从圣君士坦丁与海伦娜教堂一侧进拱门，到格奥尔基亚迪宅邸一侧回望拍照，避开狭窄通行线。"
+      }
+    }
   },
   {
     "slug": "small-basilica",
@@ -239,7 +337,21 @@
       "",
       "12:30–13:00"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The three-aisled early Christian church had a chapel to the south and a baptistery to the north. Compare the geometric pavement with the figurative mosaics by the baptism area.",
+        "walk": "Follow Maria Luiza Boulevard east to 31A. Inside, read the plan before circling the walkways. For photos, use the viewing edge and angle across the deer mosaic where permitted."
+      },
+      "bg": {
+        "history": "Трикорабната раннохристиянска църква имала параклис на юг и баптистерий на север. Сравнете геометричната настилка с фигурите около кръщелнята.",
+        "walk": "Вървете на изток по бул. „Княгиня Мария Луиза“ до №31А. Вътре първо вижте плана, после обиколете пътеките. Където е разрешено, снимайте мозайката с елените под ъгъл от площадката."
+      },
+      "zh": {
+        "history": "这座早期基督教堂有三条纵廊，南侧为小礼拜堂，北侧设洗礼堂。对照几何地坪和洗礼区的动物图案看看工匠如何变化构图。",
+        "walk": "沿玛丽亚·路易莎大道向东到31A，进馆先读平面图再沿参观道绕行。允许拍照时可从观赏边缘斜拍鹿纹。"
+      }
+    }
   },
   {
     "slug": "archaeological-museum",
@@ -264,7 +376,21 @@
       3.7,
       21
     ],
-    "photo": "/gallery/plovdiv/archaeological-museum.webp"
+    "photo": "/gallery/plovdiv/archaeological-museum.webp",
+    "guide": {
+      "en": {
+        "history": "Opened in 1882, the institution grew from archaeological and coin collections into a museum. Its objects connect modern Plovdiv with Thracian communities and Roman Philippopolis.",
+        "walk": "From the Main Street turn west toward Saedinenie Square. Pair the galleries with the Unification Museum next door, and take an exterior photo from the square."
+      },
+      "bg": {
+        "history": "Открит през 1882 г., музеят започва с археологически и нумизматични сбирки. Предметите свързват днешен Пловдив с тракийския свят и римския Филипопол.",
+        "walk": "От Главната завийте на запад към площад „Съединение“. Съчетайте с музея на Съединението и снимайте фасадата от площада."
+      },
+      "zh": {
+        "history": "博物馆于1882年开放，从考古和钱币收藏发展而来。馆藏把今天的普罗夫迪夫与色雷斯历史、古罗马菲利波波利斯串了起来。",
+        "walk": "从主步行街向西去统一广场，可与旁边的统一博物馆连看。站在广场上拍博物馆外观。"
+      }
+    }
   },
   {
     "slug": "ethnographic-museum",
@@ -289,7 +415,21 @@
       4.0,
       34
     ],
-    "photo": "/gallery/plovdiv/ethnographic-museum.webp"
+    "photo": "/gallery/plovdiv/ethnographic-museum.webp",
+    "guide": {
+      "en": {
+        "history": "Hadji Georgi built the house for Argir Kuyumdzhioglu in 1847. The curved facade fronts rooms that display metalwork, textiles and domestic interiors from the region.",
+        "walk": "From Hisar Kapia continue to the courtyard gate. Photograph the spread of the curved facade before going in, then compare town and mountain clothing in the displays."
+      },
+      "bg": {
+        "history": "Хаджи Георги построява къщата за Аргир Куюмджиоглу през 1847 г. Зад извитата фасада са показани метални съдове, тъкани и регионални интериори.",
+        "walk": "От Хисар капия продължете към дворната порта. Снимайте широката извивка на фасадата, после сравнете градските и планинските носии."
+      },
+      "zh": {
+        "history": "哈吉·格奥尔基于1847年为富商库尤姆久奥卢建造此宅。弧形立面后展出当地金属器、织物和生活陈设。",
+        "walk": "从希萨尔卡皮亚城门往庭院大门走，进馆前拍完整弧形立面，入内后对照城市和山区服饰。"
+      }
+    }
   },
   {
     "slug": "unification-museum",
@@ -314,7 +454,21 @@
       3.3,
       18
     ],
-    "photo": "/gallery/plovdiv/unification-museum.webp"
+    "photo": "/gallery/plovdiv/unification-museum.webp",
+    "guide": {
+      "en": {
+        "history": "The exhibition opened for the centenary of the 1885 unification of the Principality of Bulgaria and Eastern Rumelia. Documents, photographs and objects separate the political decision from the military events that followed.",
+        "walk": "Cross Saedinenie Square toward the former assembly building. Read the chronology inside, then frame the entrance from across the square."
+      },
+      "bg": {
+        "history": "Експозицията е открита за стогодишнината от Съединението през 1885 г. на Княжество България и Източна Румелия. Документи, снимки и предмети разграничават политическото решение от последвалите военни събития.",
+        "walk": "Пресечете площад „Съединение“ към бившето Областно събрание. Проследете хронологията вътре и снимайте входа от отсрещния край."
+      },
+      "zh": {
+        "history": "展馆为纪念保加利亚公国与东鲁米利亚于1885年统一一百周年而开设。档案、照片和展品分别讲清政治决议及其后的军事事件。",
+        "walk": "穿过统一广场去原议会建筑，馆内顺时间线阅读，出门到广场对侧拍正门。"
+      }
+    }
   },
   {
     "slug": "bulgarian-revival-museum",
@@ -339,7 +493,21 @@
       3.8,
       21
     ],
-    "photo": "/gallery/plovdiv/bulgarian-revival-museum.webp"
+    "photo": "/gallery/plovdiv/bulgarian-revival-museum.webp",
+    "guide": {
+      "en": {
+        "history": "Merchant Dimitar Georgiadi’s 1848 house contains a history exhibition spanning the fifteenth to nineteenth centuries. Follow the material on independent schools and church life to see the Revival beyond architecture.",
+        "walk": "Pass through Hisar Kapia and stop at the red facade on Tsanko Lavrenov Street. Step aside from the gate for an oblique view along the cobbles."
+      },
+      "bg": {
+        "history": "В къщата на търговеца Димитър Георгиади от 1848 г. е разказана историята от XV до XIX век. Проследете борбите за самостоятелни училища и църква.",
+        "walk": "Минете през Хисар капия към червената фасада на ул. „Цанко Лавренов“. Отместете се от портата за диагонален кадър по калдъръма."
+      },
+      "zh": {
+        "history": "商人格奥尔基亚迪于1848年建造这座房屋，馆内覆盖15至19世纪的历史。看独立学校和教会的材料，会更理解复兴时期建筑背后的社会变化。",
+        "walk": "穿过老城门到灿科·拉夫列诺夫街的红色立面，避开门洞通道，沿石板路斜拍。"
+      }
+    }
   },
   {
     "slug": "st-marina-church",
@@ -364,7 +532,21 @@
       3.9,
       12
     ],
-    "photo": "/gallery/plovdiv/st-marina-church.webp"
+    "photo": "/gallery/plovdiv/st-marina-church.webp",
+    "guide": {
+      "en": {
+        "history": "The wooden steeple over the north entrance was completed around 1870. Inside, carved choir stands and the iconostasis reward a slow look between services.",
+        "walk": "Leave the pedestrian street for Dr Valkovich Street. Stop outside the entrance for an upward view of the timber tower, then enter quietly through the courtyard."
+      },
+      "bg": {
+        "history": "Дървената камбанария над северния вход е завършена около 1870 г. Между службите отделете време на резбованите певници и иконостаса.",
+        "walk": "Отклонете се от Главната по ул. „Д-р Вълкович“. Снимайте камбанарията нагоре откъм входа, после влезте тихо през двора."
+      },
+      "zh": {
+        "history": "北门上方的木钟楼约在1870年完工。礼拜间隙进殿，可以慢看木雕唱经台与圣像屏。",
+        "walk": "从主街转入瓦尔科维奇医生街，在入口外仰拍木钟楼，再经庭院安静入内。"
+      }
+    }
   },
   {
     "slug": "constantine-helena-church",
@@ -389,7 +571,21 @@
       3.2,
       96
     ],
-    "photo": "/gallery/plovdiv/constantine-helena-church.webp"
+    "photo": "/gallery/plovdiv/constantine-helena-church.webp",
+    "guide": {
+      "en": {
+        "history": "The Revival-period church, freestanding belfry and former parish school share one courtyard. Compare the scale of the tower with the low church and the adjoining icon exhibition.",
+        "walk": "Follow Saborna Street uphill to Hisar Kapia. From a quiet corner of the churchyard, place the belfry and roofline in the same frame without blocking the entrance."
+      },
+      "bg": {
+        "history": "Възрожденският храм, отделната камбанария и бившето енорийско училище делят един двор. Сравнете високата кула с ниския храм и съседната иконна експозиция.",
+        "walk": "Изкачете ул. „Съборна“ до Хисар капия. От свободен ъгъл на двора включете камбанарията и покрива в един кадър."
+      },
+      "zh": {
+        "history": "复兴时期的教堂、独立钟楼和旧教区学校共用一座院落。站在院中对照钟楼、低矮的教堂和旁边的圣像展馆。",
+        "walk": "沿萨博尔纳街上坡到老城门，找庭院一角把钟楼和教堂屋顶放进同一张照片，给入口留出通道。"
+      }
+    }
   },
   {
     "slug": "assumption-cathedral",
@@ -414,7 +610,21 @@
       3.0,
       22
     ],
-    "photo": "/gallery/plovdiv/assumption-cathedral.webp"
+    "photo": "/gallery/plovdiv/assumption-cathedral.webp",
+    "guide": {
+      "en": {
+        "history": "The cathedral courtyard was enlarged into a terrace in 1930. The high retaining wall and old oak gate show how the church precinct was fitted into the hillside.",
+        "walk": "Climb Saborna Street from Dzhumaya Square. Pause below the terrace for the bell tower, then go up for a closer view of the entrance."
+      },
+      "bg": {
+        "history": "През 1930 г. дворът на катедралата е разширен като тераса. Високият подпорен зид и старата дъбова порта показват как храмът е вписан в склона.",
+        "walk": "Изкачете ул. „Съборна“ от Джумаята. Спрете под терасата за камбанарията, после се качете към входа."
+      },
+      "zh": {
+        "history": "1930年，主教座堂的院子扩建为平台。高挡土墙和旧橡木门展现了教堂院落如何嵌进山坡。",
+        "walk": "从朱马亚广场沿萨博尔纳街登坡，先在平台下看钟楼，再上去近看正门。"
+      }
+    }
   },
   {
     "slug": "st-paraskeva-church",
@@ -439,7 +649,21 @@
       3.8,
       13
     ],
-    "photo": "/gallery/plovdiv/st-paraskeva-church.webp"
+    "photo": "/gallery/plovdiv/st-paraskeva-church.webp",
+    "guide": {
+      "en": {
+        "history": "The church reopened after restoration in 2007. The royal tier of the iconostasis includes eight icons painted by Zahari Zograf, with smaller works above from the Edirne school.",
+        "walk": "Approach on Petko D. Petkov Street and pause in the courtyard for an exterior photo. Inside, look along the lowest row of the icon screen before looking up."
+      },
+      "bg": {
+        "history": "Храмът е отворен отново след реставрация през 2007 г. В царския ред има осем икони на Захари Зограф, а над тях са по-малки творби на Одринската школа.",
+        "walk": "Приближете по ул. „Петко Д. Петков“ и снимайте отвън от двора. Вътре започнете с най-долния ред на иконостаса."
+      },
+      "zh": {
+        "history": "教堂于2007年修复后重新开放。圣像屏主体一排有扎哈里·佐格拉夫画的八幅圣像，上方还有埃迪尔内画派较小的作品。",
+        "walk": "从佩特科·彼得科夫街抵达，在院内拍外观。进殿后先从圣像屏最下排看起，再往上看。"
+      }
+    }
   },
   {
     "slug": "imaret-mosque",
@@ -464,7 +688,21 @@
       3.5,
       119
     ],
-    "photo": "/gallery/plovdiv/imaret-mosque.webp"
+    "photo": "/gallery/plovdiv/imaret-mosque.webp",
+    "guide": {
+      "en": {
+        "history": "The Ottoman mosque takes its name from the imaret, a charitable kitchen that supplied meals irrespective of faith. It returned to use for prayer in 1992.",
+        "walk": "Head north toward Han Kubrat Street. Stay on the public side of the entrance and frame the minaret above the lower arcade."
+      },
+      "bg": {
+        "history": "Османската джамия носи името на имарета — благотворителна кухня, която хранела хора независимо от вярата им. От 1992 г. отново е молитвен дом.",
+        "walk": "Тръгнете на север към ул. „Хан Кубрат“. Останете извън входа и снимайте минарето над ниската аркада."
+      },
+      "zh": {
+        "history": "这座奥斯曼清真寺得名于向不同信仰的人供应食物的慈善厨房，1992年恢复礼拜。",
+        "walk": "往北走到汗库布拉特街，在公共通道一侧把低矮拱廊和宣礼塔一起拍下。"
+      }
+    }
   },
   {
     "slug": "eastern-gate",
@@ -489,7 +727,21 @@
       3.8,
       21
     ],
-    "photo": "/gallery/plovdiv/eastern-gate.webp"
+    "photo": "/gallery/plovdiv/eastern-gate.webp",
+    "guide": {
+      "en": {
+        "history": "The Roman gate had a broad central opening and two smaller pedestrian passages. The surviving stone paving shows the direction of the main approach.",
+        "walk": "Walk to the lower east edge of the Old Town along Tsar Boris III Obedinitel Boulevard. Look along the paved axis and photograph from the public edge."
+      },
+      "bg": {
+        "history": "Римската порта имала широк централен проход и два по-малки за пешеходци. Запазените плочи показват посоката на главния подход.",
+        "walk": "Слезте до източното подножие на Стария град при бул. „Цар Борис III Обединител“. Погледнете по оста на настилката и снимайте от публичния край."
+      },
+      "zh": {
+        "history": "古罗马城门原有一条宽阔的中央通道和两条较窄的行人通道，留存的石板还能指认原有道路轴线。",
+        "walk": "沿沙皇鲍里斯三世大道到老城东侧山脚。在公共观赏边缘沿古路纵向取景。"
+      }
+    }
   },
   {
     "slug": "childrens-railway",
@@ -514,7 +766,21 @@
       3.3,
       1296
     ],
-    "photo": "/gallery/plovdiv/childrens-railway.webp"
+    "photo": "/gallery/plovdiv/childrens-railway.webp",
+    "guide": {
+      "en": {
+        "history": "The narrow-gauge route leaves Pioneer Station and passes a tunnel and raised looping track before Panorama Station.",
+        "walk": "Go straight to Pioneer Station first. Allow time for the return ride. Keep behind the platform edge when photographing the locomotive."
+      },
+      "bg": {
+        "history": "Теснолинейката тръгва от гара „Пионер“ и минава през тунел и извита естакада до „Панорама“.",
+        "walk": "Отидете първо до гара „Пионер“. Предвидете време за връщане и останете зад ръба на перона, когато снимате локомотива."
+      },
+      "zh": {
+        "history": "窄轨小火车从先锋站发车，经过隧道和弯曲高架段，再抵达全景站。",
+        "walk": "先到先锋站安排往返行程，拍机车时站在站台边线内侧。"
+      }
+    }
   },
   {
     "slug": "city-art-gallery",
@@ -531,7 +797,21 @@
       "bg": "Проследете постоянната експозиция от по-ранната българска живопис към модерните зали и сравнете темите и стиловете.",
       "zh": "从较早的保加利亚绘画一路看到现代展厅，比较不同时期的题材和画法。"
     },
-    "photo": "/gallery/plovdiv/city-art-gallery.webp"
+    "photo": "/gallery/plovdiv/city-art-gallery.webp",
+    "guide": {
+      "en": {
+        "history": "The Bulgarian art collection occupies the former girls’ high school designed by Yosif Shniter in 1881. Its collection reopened after restoration in 2022.",
+        "walk": "Use the Saborna Street entrance. Start with early paintings before moving to modern works, then photograph the former school from the foot of its approach."
+      },
+      "bg": {
+        "history": "Постоянната експозиция е в бившата Девическа гимназия на Йосиф Шнитер от 1881 г. След реставрация тя отново отваря през 2022 г.",
+        "walk": "Влезте откъм ул. „Съборна“. Започнете с ранната живопис, преминете към модерните творби и снимайте сградата от долния край на подхода."
+      },
+      "zh": {
+        "history": "保加利亚艺术常设展设在约西夫·施尼特尔1881年设计的旧女子高中，修复后于2022年重新开放。",
+        "walk": "从萨博尔纳街进馆，按早期到现代绘画的顺序看展，出馆后在坡道下端拍旧校舍。"
+      }
+    }
   },
   {
     "slug": "georgi-bozhilov-gallery",
@@ -548,7 +828,21 @@
       "bg": "Проследете промените в рисунъка, цвета и композицията в творбите на художника, известен като Слона.",
       "zh": "这座展馆聚焦当地人称为「大象」的画家，慢慢比较作品里的线条、用色和构图。"
     },
-    "photo": "/gallery/plovdiv/georgi-bozhilov-gallery.webp"
+    "photo": "/gallery/plovdiv/georgi-bozhilov-gallery.webp",
+    "guide": {
+      "en": {
+        "history": "The 1860 Skobelev House became home to a permanent exhibition of Georgi Bozhilov’s work in 2003. The Revival-era house provides an intimate setting for his modern paintings.",
+        "walk": "Find number 1 on Knyaz Tseretelev Street. Look for shifts in palette between rooms. Photograph the decorated end wall from the lane."
+      },
+      "bg": {
+        "history": "Къща „Скобелева“ от 1860 г. приютява постоянната експозиция на Георги Божилов от 2003 г. Възрожденските стаи дават близък поглед към модерната му живопис.",
+        "walk": "Потърсете №1 на ул. „Княз Церетелев“. Следете промените в цветовете между залите. Снимайте изписаната странична стена от улицата."
+      },
+      "zh": {
+        "history": "1860年建成的斯科别列夫宅邸自2003年起设格奥尔基·博日洛夫常设展。老房间的尺度让观看现代绘画更贴近作品。",
+        "walk": "到克尼亚兹·采雷捷列夫街1号，分房间比较用色，从街上拍建筑的彩饰侧墙。"
+      }
+    }
   },
   {
     "slug": "plovdiv-drama-theatre",
@@ -569,7 +863,21 @@
       42.145154,
       24.749064
     ],
-    "photo": "/gallery/plovdiv/plovdiv-drama-theatre.webp"
+    "photo": "/gallery/plovdiv/plovdiv-drama-theatre.webp",
+    "guide": {
+      "en": {
+        "history": "The theatre hosts Plovdiv’s Scene on a Crossroad festival. On the pedestrian street, its courtyard and red facade form a forecourt for the performance spaces.",
+        "walk": "Follow Knyaz Alexander I Street and check the entrance printed on your ticket. From the street, frame the red facade and arcades before the doors open."
+      },
+      "bg": {
+        "history": "Театърът е домакин на фестивала „Сцена на кръстопът“. Червената фасада и дворът оформят подход към залите откъм Главната.",
+        "walk": "Вървете по ул. „Княз Александър I“ и проверете входа на билета. Преди отваряне снимайте фасадата и аркадите откъм улицата."
+      },
+      "zh": {
+        "history": "剧院承办普罗夫迪夫「十字路口舞台」戏剧节。红色立面和庭院从步行街向内串起演出空间。",
+        "walk": "沿亚历山大一世街走，按票面入口进场。开门前可从街侧拍红墙与拱廊。"
+      }
+    }
   },
   {
     "slug": "international-fair",
@@ -586,7 +894,21 @@
       "bg": "Проверете павилиона и входа в програмата на събитието, преди да прекосите Марица.",
       "zh": "过马里查河前先看活动安排，记下展馆编号和入口。"
     },
-    "photo": "/gallery/plovdiv/international-fair.webp"
+    "photo": "/gallery/plovdiv/international-fair.webp",
+    "guide": {
+      "en": {
+        "history": "The exhibition complex combines large trade pavilions with a congress centre. The site is organized around event halls rather than a single exhibition room.",
+        "walk": "Cross the Maritsa toward the fairgrounds and match the gate and pavilion to your event ticket. Photograph the exterior plaza before joining the entrance queue."
+      },
+      "bg": {
+        "history": "Панаирният комплекс обединява големи изложбени павилиони и конгресен център. Отделните събития са разпределени в различни палати.",
+        "walk": "Прекосете Марица към панаира и сверете входа и палатата с билета. Снимайте външния площад, преди да се наредите за вход."
+      },
+      "zh": {
+        "history": "会展中心由多座大型展馆与会议中心组成，各场活动分布于不同馆号。",
+        "walk": "过马里查河去展场，先按票面找入口和馆号。排队前可在外广场拍场馆轮廓。"
+      }
+    }
   },
   {
     "slug": "encho-pironkov-gallery",
@@ -603,7 +925,21 @@
       "bg": "Потърсете ярките цветни полета и начина, по който фигурите заемат повърхността на картината в творбите на Пиронков.",
       "zh": "看皮龙科夫作品时，留意醒目的色块和人物在整个画面中的位置。"
     },
-    "photo": "/gallery/plovdiv/encho-pironkov-gallery.webp"
+    "photo": "/gallery/plovdiv/encho-pironkov-gallery.webp",
+    "guide": {
+      "en": {
+        "history": "Pironkov was part of the generation that reshaped Plovdiv painting in the 1960s. The permanent exhibition follows different periods through works he donated.",
+        "walk": "Go to Vasil Kanchev Street and look at the courtyard facade before entering. Compare the way figures are placed inside different blocks of colour in two rooms."
+      },
+      "bg": {
+        "history": "Пиронков е сред художниците, обновили пловдивската живопис през 60-те години. Постоянната експозиция проследява различни негови периоди чрез дарени от него творби.",
+        "walk": "Отидете на ул. „Васил Кънчев“ и разгледайте дворната фасада преди входа. Сравнете мястото на фигурите в цветните полета в две зали."
+      },
+      "zh": {
+        "history": "皮龙科夫属于1960年代推动当地绘画变化的一代，他捐赠的作品组成按不同时期展开的常设展。",
+        "walk": "到瓦西尔·坎切夫街后先看向院内的立面，拍好外观，再入馆到不同房间比较色块里的人物位置。"
+      }
+    }
   },
   {
     "slug": "icons-gallery",
@@ -620,7 +956,21 @@
       "bg": "Сравнете позлатата, надписите и позите на иконите, а после вижте икони в богослужебна среда в съседния храм.",
       "zh": "先比较展馆圣像画的金饰、题字和人物姿态，再到隔壁教堂看圣像画在礼拜空间中的摆放。"
     },
-    "photo": "/gallery/plovdiv/icons-gallery.webp"
+    "photo": "/gallery/plovdiv/icons-gallery.webp",
+    "guide": {
+      "en": {
+        "history": "The icon exhibition opened in 1975 above a round tower of the early Byzantine wall. Its paintings trace regional Orthodox iconography from the late fifteenth to the late nineteenth century.",
+        "walk": "Go to Saborna Street beside the Church of Constantine and Helena. Look for the gallery entrance independently of the church and photograph its exterior beside the wall."
+      },
+      "bg": {
+        "history": "Иконната експозиция от 1975 г. е над кръгла кула от ранновизантийската стена. Иконите проследяват развитието на православната живопис в региона от края на XV до края на XIX век.",
+        "walk": "Отидете на ул. „Съборна“ до храма „Св. св. Константин и Елена“. Потърсете отделния вход на галерията и снимайте отвън до зида."
+      },
+      "zh": {
+        "history": "1975年开放的圣像馆建在早期拜占庭城墙的一座圆塔上方。展品串起当地15世纪末至19世纪末的东正教圣像画传统。",
+        "walk": "沿萨博尔纳街到圣君士坦丁与海伦娜教堂旁，找画馆自己的入口，从墙边拍展馆外观。"
+      }
+    }
   },
   {
     "slug": "tsanko-lavrenov-gallery",
@@ -637,7 +987,21 @@
       "bg": "Разгледайте мексиканските графики и занаяти, после се качете при наситените градски пейзажи на Лавренов.",
       "zh": "先看墨西哥版画和手工艺品，再上楼看拉夫列诺夫层次密集的城市风景画。"
     },
-    "photo": "/gallery/plovdiv/tsanko-lavrenov-gallery.webp"
+    "photo": "/gallery/plovdiv/tsanko-lavrenov-gallery.webp",
+    "guide": {
+      "en": {
+        "history": "The gallery opened in 1981 with two collections in one building. Lavrenov’s layered townscapes and the Mexican prints and crafts give the floors contrasting subjects.",
+        "walk": "Enter on Artin Gidikov Street. Work through the Mexican collection before going upstairs. Photograph the projecting facade from the courtyard edge."
+      },
+      "bg": {
+        "history": "Галерията отваря през 1981 г. с две колекции в една сграда. Градските пейзажи на Лавренов и мексиканските графики и занаяти дават различен облик на етажите.",
+        "walk": "Влезте от ул. „Артин Гидиков“. Разгледайте мексиканската сбирка, преди да се качите. Снимайте издадената фасада от края на двора."
+      },
+      "zh": {
+        "history": "1981年开放的艺术馆在一座建筑里设两套展览。拉夫列诺夫层层铺陈的城市画和墨西哥版画、手工艺品各有面貌。",
+        "walk": "从阿尔廷·吉迪科夫街进入，先看墨西哥展再上楼。从院边拍外挑的立面。"
+      }
+    }
   },
   {
     "slug": "stambolyan-house",
@@ -665,7 +1029,21 @@
       "09:30–18:00",
       "13:00–13:30"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "The symmetrical two-storey house sits on the eastern slope of Dzhambaz Tepe. Since 2010 its rooms have held a permanent exhibition of Dimitar Kirov’s paintings.",
+        "walk": "Walk down Kiril Nektariev Street to number 15. Look back from below the house for a view of its position on the slope before entering."
+      },
+      "bg": {
+        "history": "Симетричната двуетажна къща е на източния склон на Джамбаз тепе. От 2010 г. в стаите има постоянна експозиция на Димитър Киров.",
+        "walk": "Слезте по ул. „Кирил Нектариев“ до №15. Преди да влезете, погледнете нагоре от ниската част на улицата за кадър на къщата върху склона."
+      },
+      "zh": {
+        "history": "这座对称的两层民居位于詹巴兹山的东坡。自2010年起，老宅房间展出迪米塔尔·基罗夫的作品。",
+        "walk": "沿基里尔·内克塔里耶夫街下坡到15号，入馆前可从地势较低的一侧回望住宅和山坡。"
+      }
+    }
   },
   {
     "slug": "rowing-canal",
@@ -690,7 +1068,21 @@
       3.7,
       44
     ],
-    "photo": "/gallery/plovdiv/rowing-canal.webp"
+    "photo": "/gallery/plovdiv/rowing-canal.webp",
+    "guide": {
+      "en": {
+        "history": "The purpose-built rowing course has a long straight water axis, with paths for walking, running and cycling beside the banks.",
+        "walk": "Start at the city end and pick one bank for an out-and-back walk. From a signed public crossing, align the frame with the length of the course."
+      },
+      "bg": {
+        "history": "Гребното трасе е дълга права водна ос с алеи за ходене, бягане и колоездене по бреговете.",
+        "walk": "Започнете откъм града и изберете един бряг за отиване и връщане. От обозначено обществено пресичане снимайте по дължината на канала."
+      },
+      "zh": {
+        "history": "笔直的人工赛艇水道两边设步行、跑步和骑行路线。",
+        "walk": "从靠市区的一端开始，选一侧岸线往返。在有标识的公共跨道上沿水道长轴拍摄。"
+      }
+    }
   },
   {
     "slug": "lamartin-house",
@@ -715,7 +1107,21 @@
       3.4,
       650
     ],
-    "photo": "/gallery/plovdiv/lamartin-house.webp"
+    "photo": "/gallery/plovdiv/lamartin-house.webp",
+    "guide": {
+      "en": {
+        "history": "French writer Alphonse de Lamartine stayed here in 1833. The corner facade projects above the sloping street, making the house a good example of how Old Town builders used tight hillside plots.",
+        "walk": "Follow Knyaz Tseretelev Street to the corner. Step down the slope for an exterior photo of both elevations and keep the visit to the street unless an interior event is advertised."
+      },
+      "bg": {
+        "history": "Френският писател Алфонс дьо Ламартин отсяда тук през 1833 г. Еркерите над наклонената улица показват как строителите са използвали тесния терен.",
+        "walk": "Вървете по ул. „Княз Церетелев“ до ъгъла. Слезте малко за кадър на двете фасади и останете на улицата, освен при обявено събитие вътре."
+      },
+      "zh": {
+        "history": "法国作家拉马丁于1833年曾在这里下榻。转角立面向坡道上方外挑，展现老城工匠怎样利用狭窄坡地。",
+        "walk": "沿克尼亚兹·采雷捷列夫街到转角，走到坡下拍两个立面；如有公开活动，再按公告入内。"
+      }
+    }
   },
   {
     "slug": "ivan-vazov-library",
@@ -736,7 +1142,21 @@
       42.139446,
       24.746044
     ],
-    "photo": "/gallery/plovdiv/ivan-vazov-library.webp"
+    "photo": "/gallery/plovdiv/ivan-vazov-library.webp",
+    "guide": {
+      "en": {
+        "history": "The library preserves regional posters, photographs and performing-arts material alongside books. Its cultural programme includes exhibitions and encounters with authors.",
+        "walk": "Leave the garden on the south side and follow Avksentiy Veleshki Street to the entrance. Shoot the modern facade from the opposite pavement and check the event listing for indoor visits."
+      },
+      "bg": {
+        "history": "Освен книги библиотеката пази местни плакати, снимки и материали за сценичните изкуства. В програмата има изложби и срещи с автори.",
+        "walk": "Излезте от южната страна на градината и вървете по ул. „Авксентий Велешки“. Снимайте фасадата от отсрещния тротоар и проверете програмата за посещение вътре."
+      },
+      "zh": {
+        "history": "图书馆除了图书，也保留当地演出的海报、照片和舞台艺术档案，并举办展览及作家见面活动。",
+        "walk": "从花园南侧出去，沿阿夫克森蒂·韦莱什基街找入口。从对面人行道拍现代立面，进馆看展前先查活动安排。"
+      }
+    }
   },
   {
     "slug": "zlatyu-boyadzhiev-gallery",
@@ -768,7 +1188,21 @@
       "09:30–18:00",
       "13:00–13:30"
     ],
-    "tickets": "https://oldplovdiv.bg/en/tickets"
+    "tickets": "https://oldplovdiv.bg/en/tickets",
+    "guide": {
+      "en": {
+        "history": "Dr Stoyan Chomakov’s neoclassical house was built between 1858 and 1860. The gallery has shown both periods of Boyadzhiev’s painting here since 1984.",
+        "walk": "Walk up Saborna Street to number 18. Before entering, photograph the balanced facade from a little off centre. Inside, compare the figures in one painting from each period."
+      },
+      "bg": {
+        "history": "Неокласическата къща на д-р Стоян Чомаков е строена между 1858 и 1860 г. От 1984 г. тук са представени двата периода на Бояджиев.",
+        "walk": "Изкачете ул. „Съборна“ до №18. Снимайте симетричната фасада леко встрани от центъра, а вътре сравнете фигурите в по една картина от всеки период."
+      },
+      "zh": {
+        "history": "乔马科夫医生的新古典主义宅邸建于1858至1860年。自1984年起这里展出博亚吉耶夫前后两个不同创作时期的画。",
+        "walk": "沿萨博尔纳街上坡到18号，略偏正中拍对称立面。进馆后两个时期各选一幅，看人物画法怎么变。"
+      }
+    }
   },
   {
     "slug": "eirene-mosaics",
@@ -793,7 +1227,21 @@
       3.3,
       519
     ],
-    "photo": "/gallery/plovdiv/eirene-mosaics.webp"
+    "photo": "/gallery/plovdiv/eirene-mosaics.webp",
+    "guide": {
+      "en": {
+        "history": "The mosaics belonged to a late-antique building with rooms around a courtyard. Geometric borders frame floral and figural designs, including the face associated with Eirene.",
+        "walk": "Use the Archaeology underpass off Tsar Boris III Obedinitel Boulevard. Follow the designated route around the pavement. Where photos are allowed, frame a whole border before shooting details."
+      },
+      "bg": {
+        "history": "Мозайките са от късноантична сграда със стаи около двор. Геометрични рамки ограждат растителни и фигурални мотиви, включително образа на Ейрене.",
+        "walk": "Влезте в подлез „Археология“ откъм бул. „Цар Борис III Обединител“. Следвайте обозначения маршрут. Ако е позволено да снимате, хванете цяла рамка преди детайлите."
+      },
+      "zh": {
+        "history": "马赛克原属晚期古代的一座围院建筑。几何边框围住花草和人物图案，艾瑞涅的面孔就在其中。",
+        "walk": "从沙皇鲍里斯三世大道下到考古地下通道，沿指定参观道走。允许拍摄时先拍一整圈边框，再拍局部。"
+      }
+    }
   },
   {
     "slug": "st-nedelya-church",
@@ -818,7 +1266,21 @@
       3.4,
       661
     ],
-    "photo": "/gallery/plovdiv/st-nedelya-church.webp"
+    "photo": "/gallery/plovdiv/st-nedelya-church.webp",
+    "guide": {
+      "en": {
+        "history": "Late nineteenth-century rebuilding added the large dome. The garden, church and old clergy house form a group, with rooms once used for teaching.",
+        "walk": "Reach P. R. Slaveykov Street from the Eastern Gate. From the garden approach, step back to include both the bell tower and the dome."
+      },
+      "bg": {
+        "history": "Преустройствата в края на XIX век добавят големия купол. Градината, храмът и старата църковна къща образуват ансамбъл, в който някога се е преподавало.",
+        "walk": "От Източната порта стигнете до ул. „П. Р. Славейков“. От подхода към градината отстъпете, за да включите купола и камбанарията."
+      },
+      "zh": {
+        "history": "19世纪末的改建增设了大穹顶，庭院、教堂及旧神职人员住宅组成一组建筑，旧宅部分房间曾用来授课。",
+        "walk": "从东门遗址走到斯拉韦伊科夫街，庭院入口处往后退几步，可同时拍到穹顶和钟楼。"
+      }
+    }
   },
   {
     "slug": "roman-odeon",
