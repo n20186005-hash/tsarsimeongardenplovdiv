@@ -1747,5 +1747,76 @@
         "walk": "从希萨尔城门沿老城街巷上坡前往内贝特山。站在游览步道平坦处，把石墙和远处的城市天际线一起拍入。"
       }
     }
+  },
+  {
+    "slug": "bunardzhik",
+    "kind": "outdoor",
+    "address": "Бул. Руски, източен подход към Бунарджика",
+    "source": "https://www.plovdiv.bg/item/ecology/protected-areas-biodiversity/protected-areas/bunardzhika/",
+    "photo": "/gallery/plovdiv/bunardzhik.webp",
+    "photoCredit": "Минко Михайлов / Община Пловдив",
+    "photoSource": "https://www.plovdiv.bg/item/ecology/protected-areas-biodiversity/protected-areas/bunardzhika/",
+    "names": {
+      "en": "Bunardzhik Hill",
+      "bg": "Хълм Бунарджик",
+      "zh": "布纳尔吉克山"
+    },
+    "detail": {
+      "en": "Climb from Ruski Boulevard through the wooded park to an open view over central Plovdiv.",
+      "bg": "Изкачете се от бул. „Руски“ през залесения парк до открита гледка към центъра на Пловдив.",
+      "zh": "从鲁斯基大道沿林荫步道上山，走到开阔处俯瞰普罗夫迪夫市中心。"
+    },
+    "guide": {
+      "en": {
+        "history": "The hill became a protected natural landmark in 1995. Its syenite outcrops are the focus of the designation.",
+        "walk": "Use the paths from Ruski Boulevard and stay on the marked park routes. Photograph the city from the broad upper paths, with the trees and exposed rock in the foreground."
+      },
+      "bg": {
+        "history": "Хълмът е обявен за природна забележителност през 1995 г. Опазването е насочено към неговите сиенитни скали.",
+        "walk": "Тръгнете по алеите от бул. „Руски“ и следвайте обозначените паркови маршрути. Снимайте града от широките горни алеи с дърветата и скалите на преден план."
+      },
+      "zh": {
+        "history": "布纳尔吉克山于1995年列为自然地标，保护重点是山体裸露的正长岩。",
+        "walk": "从鲁斯基大道进入公园，沿有标识的步道上行。在上段宽阔步道拍摄城市全景，把树木和裸露岩石收入前景。"
+      }
+    },
+    "manager": {
+      "en": "Plovdiv Municipality",
+      "bg": "Община Пловдив",
+      "zh": "普罗夫迪夫市政府"
+    }
+  },
+  {
+    "slug": "maritsa-pedestrian-bridge",
+    "kind": "outdoor",
+    "address": "Ул. Райко Даскалов, южен вход на Пешеходния мост",
+    "source": "https://visitplovdiv.com/en/node/723",
+    "photo": "/gallery/plovdiv/maritsa-pedestrian-bridge.webp",
+    "photoCredit": "Isip2 westboro / Wikimedia Commons",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pedestrian_Bridge_in_Plovdiv.jpg",
+    "names": {
+      "en": "Maritsa Pedestrian Bridge",
+      "bg": "Пешеходен мост над Марица",
+      "zh": "马里查河步行桥"
+    },
+    "detail": {
+      "en": "Follow the pedestrian street north to the covered bridge over the Maritsa River.",
+      "bg": "Продължете на север по пешеходната улица до покрития мост над Марица.",
+      "zh": "沿市中心步行街往北，走到横跨马里查河的有盖步行桥。"
+    },
+    "guide": {
+      "en": {
+        "history": "The bridge carries the city-centre pedestrian route across the river. Its enclosed passage has shops, while the riverbank offers a view of the full span.",
+        "walk": "Enter from Rayko Daskalov Street on the south bank. Photograph the bridge from the riverside pavement before crossing."
+      },
+      "bg": {
+        "history": "Мостът продължава централната пешеходна ос отвъд реката. В покрития проход има магазини, а от брега се вижда цялото съоръжение.",
+        "walk": "Влезте откъм ул. „Райко Даскалов“ на южния бряг. Снимайте моста от крайбрежния тротоар, преди да прекосите реката."
+      },
+      "zh": {
+        "history": "这座桥把市中心步行区延伸到马里查河北岸。桥内有商铺，站在河岸才能看清完整的桥身。",
+        "walk": "从南岸的赖科·达斯卡洛夫街上桥。过河之前，可以先在河岸人行道上拍下桥身。"
+      }
+    }
   }
 ]

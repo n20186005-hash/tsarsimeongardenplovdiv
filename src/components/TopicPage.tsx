@@ -111,6 +111,12 @@ export default function TopicPage({ locale, slug, content }: Props) {
     ],
   };
 
+  const northernStops = ['nearby/nebet-tepe', 'nearby/maritsa-pedestrian-bridge', 'nearby/bunardzhik'];
+  const northernWalk = {
+    en: ['Walk from the garden to the Old Town, the Maritsa and Bunardzhik', 'Start at Tsar Simeon Garden and walk north to Dzhumaya Square. Climb through the Old Town to Nebet Tepe, then descend via Kapana to Rayko Daskalov Street and the south end of the pedestrian bridge. Return to the south bank after crossing, follow the riverside west and turn inland at Ruski Boulevard for Bunardzhik.'],
+    bg: ['Пеша от градината до Стария град, Марица и Бунарджика', 'От Цар Симеоновата градина вървете на север до Джумаята. Изкачете се през Стария град до Небет тепе, после слезте през Капана към ул. „Райко Даскалов“ и южния вход на Пешеходния мост. След преминаването се върнете на южния бряг, продължете на запад край реката и завийте по бул. „Руски“ към Бунарджика.'],
+    zh: ['从花园步行到老城、马里查河和布纳尔吉克山', '从沙皇西美昂花园向北走到朱马亚广场，穿过老城上内贝特山，再经卡帕纳街区下坡，沿赖科·达斯卡洛夫街到步行桥南端。过桥后折返南岸，沿河向西走，再从鲁斯基大道转入市区，前往布纳尔吉克山。'],
+  }[language];
   const related = relatedTopics(slug, locale);
 
   return (
@@ -131,6 +137,21 @@ export default function TopicPage({ locale, slug, content }: Props) {
           </header>
 
           {place ? <PlaceVisit slug={slug} locale={language} intro={content.intro} /> : <p>{content.intro}</p>}
+
+          {(slug === 'nearby' || northernStops.includes(slug)) && (
+            <section>
+              <h2>{northernWalk[0]}</h2>
+              <p>{northernWalk[1]}</p>
+              <ol className="mt-3 list-decimal pl-5">
+                {northernStops.map((stop) => {
+                  const name = getPlace(stop)?.names[language];
+                  return name && (
+                    <li key={stop}>{stop === slug ? name : <a href={`/${locale}/${stop}`}>{name}</a>}</li>
+                  );
+                })}
+              </ol>
+            </section>
+          )}
 
           {content.sections.map((s) => (
             <section key={s.heading}>

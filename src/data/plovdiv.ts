@@ -176,6 +176,20 @@ export function placeDirections(place: Place, locale: Locale) {
       zh: '从花园往西走，按地图找步行入口。想缩短步行距离，可以直接打车过去。',
     }[locale];
   }
+  if (place.slug === 'maritsa-pedestrian-bridge') {
+    return {
+      en: 'Walk north from Central Square via the Main Street and Dzhumaya Square. Continue along Rayko Daskalov Street to the bridge’s south entrance.',
+      bg: 'От Централния площад вървете на север по Главната през Джумаята. Продължете по ул. „Райко Даскалов“ до южния вход на моста.',
+      zh: '从中央广场沿主步行街向北，经朱马亚广场后，沿赖科·达斯卡洛夫街走到步行桥南端。',
+    }[locale];
+  }
+  if (place.slug === 'bunardzhik') {
+    return {
+      en: 'Head west from the garden to Ruski Boulevard, then look for the uphill park paths on the west side of the boulevard.',
+      bg: 'От градината тръгнете на запад към бул. „Руски“, после потърсете алеите нагоре от западната страна на булеварда.',
+      zh: '从花园向西走到鲁斯基大道，在大道西侧找上山的公园步道。',
+    }[locale];
+  }
   if (place.slug === 'nebet-tepe' || (p && p[0] >= 42.147 && p[1] >= 24.749 && p[1] < 24.756) || place.kind === 'art') {
     return {
       en: 'Walk north along the Main Street to Dzhumaya Square. From there take the uphill lanes into the Old Town. Allow extra time for cobbles.',
