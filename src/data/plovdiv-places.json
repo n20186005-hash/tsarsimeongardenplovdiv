@@ -1741,7 +1741,24 @@
         "extraFaq": {
           "question": "Can I walk on the old walls?",
           "answer": "Stay on designated paths and photograph the masonry from the path. The museum prohibits climbing or sitting on the walls."
-        }
+        },
+        "route": [
+          "Start at the garden and reach Dzhumaya Square before taking the Old Town lanes uphill.",
+          "Pass Hisar Kapia and follow the signs to the archaeological complex.",
+          "Follow the marked paths past the defensive walls, then return to the Old Town lanes."
+        ],
+        "tip": "Wear shoes with grip for the uphill cobbles. Keep the bridge walk for after the hill if you want a flatter finish.",
+        "feature": "Thracian settlement, defensive masonry and a medieval cistern",
+        "visitorFaq": [
+          {
+            "question": "Can I visit without a reservation?",
+            "answer": "Independent entry is free every day. Book and confirm in advance for a museum guide."
+          },
+          {
+            "question": "Can I bring a dog?",
+            "answer": "The museum permits guide dogs. Leave other pets outside the complex."
+          }
+        ]
       },
       "bg": {
         "history": "Небет тепе пази следи от най-ранното селище на Трихълмието. Потърсете големите каменни блокове без спойка в най-старата крепостна стена и останките от средновековното водохранилище.",
@@ -1750,7 +1767,24 @@
         "extraFaq": {
           "question": "Може ли да се ходи по старите зидове?",
           "answer": "Останете на обозначените алеи и снимайте от тях. Музеят забранява качването и сядането върху зидовете."
-        }
+        },
+        "route": [
+          "От градината стигнете до Джумаята и поемете нагоре през Стария град.",
+          "Минете покрай Хисар капия и следвайте табелите за археологическия комплекс.",
+          "Следвайте обозначените алеи покрай крепостните зидове, после се върнете по улиците на Стария град."
+        ],
+        "tip": "Сложете обувки с добро сцепление за калдъръма. Оставете моста за след хълма, ако предпочитате равен завършек.",
+        "feature": "Тракийско селище, крепостни зидове и средновековна щерна",
+        "visitorFaq": [
+          {
+            "question": "Нужна ли е резервация?",
+            "answer": "Самостоятелният вход е свободен всеки ден. За беседа направете предварителна заявка и изчакайте потвърждение."
+          },
+          {
+            "question": "Мога ли да доведа куче?",
+            "answer": "Музеят допуска кучета водачи. Оставете другите домашни любимци извън комплекса."
+          }
+        ]
       },
       "zh": {
         "history": "内贝特山保留了三丘地区最早聚落的遗迹。留意最古老的防御墙上未用砂浆砌合的大块石材，以及中世纪蓄水池的遗存。",
@@ -1759,7 +1793,24 @@
         "extraFaq": {
           "question": "可以登上古城墙吗？",
           "answer": "请沿标示步道参观，并从步道拍照。考古博物馆禁止攀爬或坐卧在遗址墙体上。"
-        }
+        },
+        "route": [
+          "从花园步行到朱马亚广场，沿老城街巷上坡。",
+          "经过希萨尔城门，顺指示前往考古遗址。",
+          "沿标示步道看防御墙，再经老城街巷下山。"
+        ],
+        "tip": "老城石板路有坡度，穿抓地稳的鞋。想把平路留在最后，可以下山后再逛河岸步行桥。",
+        "feature": "色雷斯聚落、防御墙与中世纪蓄水池",
+        "visitorFaq": [
+          {
+            "question": "自由参观需要预约吗？",
+            "answer": "遗址每天免费开放，自由参观可直接进入。参加博物馆导览须提前申请并获得确认。"
+          },
+          {
+            "question": "可以带狗入内吗？",
+            "answer": "遗址允许导盲犬进入，其他宠物请留在遗址外。"
+          }
+        ]
       }
     }
   },
@@ -1789,7 +1840,24 @@
         "extraFaq": {
           "question": "Which side is closest to the garden?",
           "answer": "Approach from Ruski Boulevard on the east side of the hill. Use the park paths on the west side of the boulevard and allow time for the climb."
-        }
+        },
+        "route": [
+          "From the garden, walk west to Ruski Boulevard and cross at a marked crossing.",
+          "Enter the park from the boulevard side and follow the uphill paths through the wooded slope.",
+          "Stop on a broad upper path for the panorama, then descend by the same approach."
+        ],
+        "tip": "Take water and use a shaded lower path for a shorter walk. Pause on a wide stretch before setting up a photograph.",
+        "feature": "Protected syenite hill, wooded slopes and a city panorama",
+        "visitorFaq": [
+          {
+            "question": "Can I visit without going to the top?",
+            "answer": "Yes. Walk the lower park paths and turn back toward Ruski Boulevard when you want to avoid a longer climb."
+          },
+          {
+            "question": "Where can I photograph the skyline?",
+            "answer": "Choose a broad upper path with a clear view. Use the rock and trees as foreground without stepping onto the outcrops."
+          }
+        ]
       },
       "bg": {
         "history": "Хълмът е обявен за природна забележителност през 1995 г. Опазването е насочено към неговите сиенитни скали.",
@@ -1798,7 +1866,24 @@
         "extraFaq": {
           "question": "Кой подход е най-близо до градината?",
           "answer": "Подходете от бул. „Руски“ от източната страна на хълма. Използвайте алеите западно от булеварда и предвидете време за изкачването."
-        }
+        },
+        "route": [
+          "От градината вървете на запад до бул. „Руски“ и пресечете на обозначено място.",
+          "Влезте в парка откъм булеварда и следвайте алеите нагоре през залесения склон.",
+          "Спрете на широка горна алея за панорамата и се върнете по същия подход."
+        ],
+        "tip": "Вземете вода. За кратка разходка изберете сенчестите долни алеи. Спрете за снимка на широк участък.",
+        "feature": "Защитен сиенитен хълм, залесени склонове и панорама",
+        "visitorFaq": [
+          {
+            "question": "Мога ли да посетя парка без да стигам до върха?",
+            "answer": "Да. Разходете се по долните алеи и се върнете към бул. „Руски“, за да избегнете дълго изкачване."
+          },
+          {
+            "question": "Откъде да снимам панорамата?",
+            "answer": "Потърсете широка горна алея с открита гледка. Включете скалите и дърветата в предния план, без да стъпвате върху скалите."
+          }
+        ]
       },
       "zh": {
         "history": "布纳尔吉克山于1995年列为自然地标，保护重点是山体裸露的正长岩。",
@@ -1807,7 +1892,24 @@
         "extraFaq": {
           "question": "从花园过来走哪一侧？",
           "answer": "从山体东侧的鲁斯基大道接近，走大道西侧的公园步道上山，给上坡路段多留一点时间。"
-        }
+        },
+        "route": [
+          "从花园向西走到鲁斯基大道，在标示的人行横道过街。",
+          "从大道一侧入园，沿林荫坡道上行。",
+          "在上段宽阔步道停下来俯瞰城区，再沿来路下山。"
+        ],
+        "tip": "带水上山。想少爬坡就走山脚林荫步道，拍照时选宽阔处停留。",
+        "feature": "受保护的正长岩山体、林荫坡道与城区全景",
+        "visitorFaq": [
+          {
+            "question": "不上山顶也值得去吗？",
+            "answer": "可以只走山脚的公园步道，再折返鲁斯基大道，省去较长的上坡路。"
+          },
+          {
+            "question": "在哪里拍城区天际线？",
+            "answer": "找视野开阔的上段宽步道，用岩石和树木做前景，留在步道上取景。"
+          }
+        ]
       }
     },
     "manager": {
@@ -1842,7 +1944,24 @@
         "extraFaq": {
           "question": "Where can I see the full span?",
           "answer": "Stay on the south-bank pavement and move away from the bridge entrance until the side of the crossing comes into view."
-        }
+        },
+        "route": [
+          "Walk north through Dzhumaya Square onto Rayko Daskalov Street.",
+          "At the south entrance, step onto the riverside pavement for a side view of the bridge.",
+          "Cross through the covered passage, then return to the south bank for the westbound walk toward Ruski Boulevard."
+        ],
+        "tip": "Photograph the exterior before entering the passage. Keep moving through narrow sections when people are passing.",
+        "feature": "Covered pedestrian passage, shopfronts and views from the riverbank",
+        "visitorFaq": [
+          {
+            "question": "Where do I enter from the city centre?",
+            "answer": "The south entrance is at the river end of Rayko Daskalov Street."
+          },
+          {
+            "question": "How do I continue toward Bunardzhik?",
+            "answer": "Return to the south bank after crossing, walk west and turn inland at Ruski Boulevard."
+          }
+        ]
       },
       "bg": {
         "history": "Мостът продължава централната пешеходна ос отвъд реката. В покрития проход има магазини, а от брега се вижда цялото съоръжение.",
@@ -1851,7 +1970,24 @@
         "extraFaq": {
           "question": "Откъде се вижда целият мост?",
           "answer": "Останете на тротоара на южния бряг и се отдалечете от входа, докато се открие страничният изглед."
-        }
+        },
+        "route": [
+          "От Джумаята продължете на север по ул. „Райко Даскалов“.",
+          "При южния вход излезте на крайречния тротоар за страничен изглед към моста.",
+          "Прекосете покрития проход и се върнете на южния бряг за разходката на запад към бул. „Руски“."
+        ],
+        "tip": "Снимайте отвън, преди да влезете. При разминаване не спирайте в тесните участъци.",
+        "feature": "Покрит пешеходен проход, витрини и гледки от брега",
+        "visitorFaq": [
+          {
+            "question": "Откъде се влиза от центъра?",
+            "answer": "Южният вход е в края на ул. „Райко Даскалов“ при реката."
+          },
+          {
+            "question": "Как да продължа към Бунарджика?",
+            "answer": "След прекосяването се върнете на южния бряг, вървете на запад и завийте навътре по бул. „Руски“."
+          }
+        ]
       },
       "zh": {
         "history": "这座桥把市中心步行区延伸到马里查河北岸。桥内有商铺，站在河岸才能看清完整的桥身。",
@@ -1860,7 +1996,24 @@
         "extraFaq": {
           "question": "在哪里能看见完整桥身？",
           "answer": "留在南岸人行道，沿河离开桥口一段距离，等桥的侧面完整进入视野再拍。"
-        }
+        },
+        "route": [
+          "从朱马亚广场沿赖科·达斯卡洛夫街向北走。",
+          "到南端桥口后，先走上河岸人行道，从侧面看桥身。",
+          "穿过有盖桥廊，再折返南岸，沿河向西走到鲁斯基大道。"
+        ],
+        "tip": "先在河岸拍桥身再进桥廊。遇到迎面来人时，走过狭窄处再停下来取景。",
+        "feature": "有盖步行桥廊、店面和河岸侧景",
+        "visitorFaq": [
+          {
+            "question": "从市中心过来，在哪里上桥？",
+            "answer": "沿赖科·达斯卡洛夫街走到河边，就是步行桥南端入口。"
+          },
+          {
+            "question": "过桥后怎么接布纳尔吉克山？",
+            "answer": "先折返南岸，再沿河向西走，到鲁斯基大道转入市区。"
+          }
+        ]
       }
     }
   }

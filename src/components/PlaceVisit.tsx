@@ -31,6 +31,7 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
   const uphill = place.coords && place.coords[0] >= 42.147 && place.coords[1] >= 24.749 && place.coords[1] < 24.756;
   const schedule = visit.hours ?? placeSchedule(place, locale)?.summary ?? (open ? t.publicHours : t.openVisit);
   const walking = guide?.walk ?? placeDirections(place, locale);
+  const route = guide?.route ?? [placeDirections(place, locale), walking, place.detail?.[locale] ?? t.foot];
   const arrival = placeDirections(place, locale);
   const mapUrl = placeMap(place);
   const directionsUrl = new URL('https://www.google.com/maps/dir/');
@@ -61,8 +62,8 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
         {place.slug === 'lamartin-house' && <p>{labels.district}</p>}
         <p className="mt-2"><a href={place.source}>{source}</a></p>
       </section>
-      <section><h2>{t.tips}</h2><p>{placeAccess(place, locale)}</p></section>
-      <section><h2>{t.highlights}</h2><p>{guide?.history.split(locale === 'zh' ? /。(?=.)/u : /(?<=[.!?])\s+(?=\p{Lu})/u).at(-1) ?? intro}</p></section>
+      <section><h2>{t.tips}</h2><p>{guide?.tip ?? placeAccess(place, locale)}</p></section>
+      <section><h2>{t.highlights}</h2><p>{guide?.feature ?? guide?.history.split(locale === 'zh' ? /。(?=.)/u : /(?<=[.!?])\s+(?=\p{Lu})/u).at(-1) ?? intro}</p></section>
       <section>
         <h2>{info}</h2>
         <table className="w-full text-start">
@@ -71,6 +72,7 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
             <tr><th scope="row" className="text-start py-2">{t.city}</th><td>{locale === 'zh' ? '普罗夫迪夫' : locale === 'bg' ? 'Пловдив' : 'Plovdiv'}</td></tr>
             <tr><th scope="row" className="text-start py-2">{address}</th><td>{place.address}</td></tr>
             <tr><th scope="row" className="text-start py-2">{t.hours}</th><td>{schedule}</td></tr>
+            {guide?.feature && <tr><th scope="row" className="text-start py-2">{t.highlights}</th><td>{guide.feature}</td></tr>}
             {manager && <tr><th scope="row" className="text-start py-2">{management}</th><td>{manager}</td></tr>}
           </tbody>
         </table>
@@ -83,7 +85,7 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
       </section>
       <section><h2>{t.transport}</h2><p>{arrival}</p><p><a href={directionsUrl.href}>{walkingLink}</a></p></section>
       <section><h2>{t.discovery}</h2><p>{guide?.history ?? intro}</p></section>
-      <section><h2>{t.route}</h2><ol className="list-decimal pl-5"><li>{arrival}</li><li>{walking}</li><li>{place.detail?.[locale] ?? t.foot}</li></ol></section>
+      <section><h2>{t.route}</h2><ol className="list-decimal pl-5">{route.map((step) => <li key={step}>{step}</li>)}</ol></section>
       <section><h2>{t.etiquette}</h2><p>{open ? t.foot : placeAccess(place, locale)}</p></section>
       <section><h2>{t.photo}</h2><p>{photoNotes.length ? photoNotes.join(locale === 'zh' ? '。' : ' ') : t.shot}</p></section>
       <section><h2>{t.stay}</h2><p>{western ? t.westStay : uphill ? t.oldStay : t.centralStay}</p></section>

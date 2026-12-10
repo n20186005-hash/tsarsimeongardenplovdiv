@@ -126,6 +126,7 @@ export default function TopicPage({ locale, slug, content }: Props) {
         <article className="mx-auto max-w-4xl px-5 py-12 space-y-8 [&_h1]:text-4xl [&_h2]:text-2xl [&_h2]:mb-3 [&_a]:underline">
           <header>
             <h1>{place?.names[language] ?? content.title}</h1>
+            {place?.guide?.[language]?.feature && <p>{place.guide[language].feature}</p>}
             {place && <p>{placeVisitCopy[language].kinds[place.kind]} · {place.address}</p>}
             {place && (
               <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
