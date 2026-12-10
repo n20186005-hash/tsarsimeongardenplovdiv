@@ -10,6 +10,7 @@ const historyMuseum = 'https://rimplovdiv.com/en/contact-us/';
 const historyHours: [Day, string][] = [['moSa', '08:00–17:00']];
 const galleryWeek: [Day, string][] = [['weekdays', '09:30–18:00'], ['sat', '10:00–18:00']];
 const visits: Record<string, Visit> = {
+  'nebet-tepe': { hours: [['daily', '']], official: 'https://ramplovdiv.com/режим-на-посещения/' },
   'city-art-gallery': { hours: [['tuFr', '09:30–18:00'], ['weekend', '10:00–18:00']], official: art },
   'georgi-bozhilov-gallery': { hours: [['weekdays', '09:30–18:00']], official: art },
   'encho-pironkov-gallery': { hours: galleryWeek, official: art },
@@ -43,7 +44,7 @@ export function visitorDetails(slug: string, locale: Locale) {
   const fares = visit?.fares ?? (municipalTicket.has(slug) ? [3.58,1.53] : []);
   const labels = [slug === 'roman-stadium' ? t.cinema : t.adult, t.student, t.child];
   return {
-    hours: visit?.hours?.map(([day, time]) => `${t[day]} ${time}`).join(' · '),
+    hours: visit?.hours?.map(([day, time]) => `${[t[day], time].filter(Boolean).join(' ')}`).join(' · '),
     official: visit?.official,
     tickets: visit?.tickets ?? (municipalTicket.has(slug) ? oldTown : undefined),
     price: fares.map((fare, i) => `${labels[i]} ${new Intl.NumberFormat(locale, {style:'currency',currency:'EUR'}).format(fare)}`).join(' · '),

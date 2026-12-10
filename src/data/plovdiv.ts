@@ -71,6 +71,7 @@ type Place = {
   names: Record<Locale, string>;
   address: string;
   source: string;
+  manager?: Record<Locale, string>;
   detail?: Record<Locale, string>;
   guide?: Record<Locale, { history: string; walk: string }>;
   coords?: number[];
@@ -105,6 +106,7 @@ export function placeSchedule(place: Place, locale: Locale) {
 }
 
 export function placeManager(place: Place, locale: Locale) {
+  if (place.manager) return place.manager[locale];
   if (place.kind === 'museum') return place.names[locale];
   const municipal = { en: 'Plovdiv Municipality', bg: 'Община Пловдив', zh: '普罗夫迪夫市政府' };
   if (['central-square', 'kapana', 'main-pedestrian-street', 'childrens-railway', 'rowing-canal'].includes(place.slug)) {
@@ -174,7 +176,7 @@ export function placeDirections(place: Place, locale: Locale) {
       zh: '从花园往西走，按地图找步行入口。想缩短步行距离，可以直接打车过去。',
     }[locale];
   }
-  if ((p && p[0] >= 42.147 && p[1] >= 24.749 && p[1] < 24.756) || place.kind === 'art') {
+  if (place.slug === 'nebet-tepe' || (p && p[0] >= 42.147 && p[1] >= 24.749 && p[1] < 24.756) || place.kind === 'art') {
     return {
       en: 'Walk north along the Main Street to Dzhumaya Square. From there take the uphill lanes into the Old Town. Allow extra time for cobbles.',
       bg: 'Вървете на север по Главната до площад „Джумаята“, после се изкачете по улиците на Стария град. Предвидете време за калдъръма.',

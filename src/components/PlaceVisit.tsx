@@ -33,6 +33,14 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
   const walking = guide?.walk ?? placeDirections(place, locale);
   const arrival = placeDirections(place, locale);
   const mapUrl = placeMap(place);
+  const directionsUrl = new URL('https://www.google.com/maps/dir/');
+  directionsUrl.search = new URLSearchParams({
+    api: '1',
+    origin: 'Цар Симеонова градина, Пловдив, България',
+    destination: new URL(mapUrl).searchParams.get('query') ?? place.address,
+    travelmode: 'walking',
+  }).toString();
+  const walkingLink = { en: 'Walking directions from the garden', bg: 'Пешеходен маршрут от градината', zh: '查看从花园出发的步行导航' }[locale];
   const ticketLink = visit.tickets ?? place.tickets ?? visit.official ?? place.source;
   const photoNotes = walking.trim().split(locale === 'zh' ? /。(?=.)/u : /(?<=[.!?])\s+(?=\p{Lu})/u)
     .filter(sentence => /photograph|photo|frame|shoot|сним|кадър|拍|取景|入镜/iu.test(sentence));
@@ -72,7 +80,7 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
         <p>{place.slug === 'roman-stadium' ? t.stadium : open ? t.free : ''}{(place.slug === 'roman-stadium' || open) && visit.price ? ' ' : ''}{visit.price || (open ? '' : t.quote)}</p>
         {!open && <p><a href={ticketLink}>{t.ticket}</a></p>}
       </section>
-      <section><h2>{t.transport}</h2><p>{arrival}</p></section>
+      <section><h2>{t.transport}</h2><p>{arrival}</p><p><a href={directionsUrl.href}>{walkingLink}</a></p></section>
       <section><h2>{t.discovery}</h2><p>{guide?.history ?? intro}</p></section>
       <section><h2>{t.route}</h2><ol className="list-decimal pl-5"><li>{arrival}</li><li>{walking}</li><li>{place.detail?.[locale] ?? t.foot}</li></ol></section>
       <section><h2>{t.etiquette}</h2><p>{open ? t.foot : placeAccess(place, locale)}</p></section>

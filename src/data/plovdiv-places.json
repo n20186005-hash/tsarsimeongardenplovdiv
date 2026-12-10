@@ -1709,5 +1709,43 @@
         "walk": "从花园边走向邮局，再退到广场开阔处，把现代建筑和较低的遗址层一起拍入。"
       }
     }
+  },
+  {
+    "slug": "nebet-tepe",
+    "kind": "outdoor",
+    "names": {
+      "en": "Nebet Tepe Archaeological Complex",
+      "bg": "Археологически комплекс Небет тепе",
+      "zh": "内贝特山考古遗址"
+    },
+    "address": "Небет тепе, Стария град",
+    "source": "https://ramplovdiv.com/режим-на-посещения/",
+    "manager": {
+      "en": "Regional Archaeological Museum – Plovdiv",
+      "bg": "Регионален археологически музей – Пловдив",
+      "zh": "普罗夫迪夫地区考古博物馆"
+    },
+    "photo": "/gallery/plovdiv/nebet-tepe.jpg",
+    "photoSource": "https://www.plovdiv.bg/wp-content/uploads/2012/10/nebettepe.jpg",
+    "photoCredit": "Община Пловдив / Plovdiv Municipality",
+    "detail": {
+      "en": "Climb to the northern end of the Old Town to see early settlement walls and look out over modern Plovdiv.",
+      "bg": "Изкачете се до северния край на Стария град, за да видите стените на ранното селище и гледката към днешен Пловдив.",
+      "zh": "走到老城北端的山顶，近看早期聚落城墙，再俯瞰今天的普罗夫迪夫。"
+    },
+    "guide": {
+      "en": {
+        "history": "Nebet Tepe preserves traces of the earliest settlement on the Three Hills. Look for the large unbonded blocks of the oldest defensive wall and the remains of a medieval water cistern.",
+        "walk": "From Hisar Kapia, follow the uphill streets toward Nebet Tepe. From a level part of the visitor path, photograph the stonework against the city skyline."
+      },
+      "bg": {
+        "history": "Небет тепе пази следи от най-ранното селище на Трихълмието. Потърсете големите каменни блокове без спойка в най-старата крепостна стена и останките от средновековното водохранилище.",
+        "walk": "От Хисар капия тръгнете нагоре по улиците към Небет тепе. Снимайте зида на фона на града от равен участък на посетителската пътека."
+      },
+      "zh": {
+        "history": "内贝特山保留了三丘地区最早聚落的遗迹。留意最古老的防御墙上未用砂浆砌合的大块石材，以及中世纪蓄水池的遗存。",
+        "walk": "从希萨尔城门沿老城街巷上坡前往内贝特山。站在游览步道平坦处，把石墙和远处的城市天际线一起拍入。"
+      }
+    }
   }
 ]
