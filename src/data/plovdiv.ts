@@ -73,7 +73,7 @@ type Place = {
   source: string;
   manager?: Record<Locale, string>;
   detail?: Record<Locale, string>;
-  guide?: Record<Locale, { history: string; walk: string }>;
+  guide?: Record<Locale, { history: string; walk: string; about?: string; extraFaq?: { question: string; answer: string } }>;
   coords?: number[];
   rating?: number[];
   photo?: string;
@@ -237,7 +237,7 @@ function createContent(place: Place, locale: Locale): TopicContent {
     })), ...(guide ? [
       { question: labels.historyQuestion, answer: guide.history },
       { question: labels.photoQuestion, answer: guide.walk },
-    ] : [])],
+    ] : []), ...(guide?.extraFaq ? [guide.extraFaq] : [])],
   };
 }
 

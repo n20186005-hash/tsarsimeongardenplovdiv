@@ -54,14 +54,15 @@ export default function PlaceVisit({ slug, locale, intro }: { slug: string; loca
         </figure>
       )}
       <section><h2>{t.explore}</h2><p>{intro}</p></section>
-      <section><h2>{t.tips}</h2><p>{placeAccess(place, locale)}</p></section>
-      <section><h2>{t.highlights}</h2><p>{guide?.history.split(locale === 'zh' ? /。(?=.)/u : /(?<=[.!?])\s+(?=\p{Lu})/u).at(-1) ?? intro}</p></section>
       <section className="rounded-xl border p-5" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
         <h2>{labels.about(place.names[locale])}</h2>
         {manager && <p>{labels.manager(manager)}</p>}
+        {guide?.about && <p className="mt-2">{guide.about}</p>}
         {place.slug === 'lamartin-house' && <p>{labels.district}</p>}
         <p className="mt-2"><a href={place.source}>{source}</a></p>
       </section>
+      <section><h2>{t.tips}</h2><p>{placeAccess(place, locale)}</p></section>
+      <section><h2>{t.highlights}</h2><p>{guide?.history.split(locale === 'zh' ? /。(?=.)/u : /(?<=[.!?])\s+(?=\p{Lu})/u).at(-1) ?? intro}</p></section>
       <section>
         <h2>{info}</h2>
         <table className="w-full text-start">

@@ -1736,15 +1736,30 @@
     "guide": {
       "en": {
         "history": "Nebet Tepe preserves traces of the earliest settlement on the Three Hills. Look for the large unbonded blocks of the oldest defensive wall and the remains of a medieval water cistern.",
-        "walk": "From Hisar Kapia, follow the uphill streets toward Nebet Tepe. From a level part of the visitor path, photograph the stonework against the city skyline."
+        "walk": "From Hisar Kapia, follow the uphill streets toward Nebet Tepe. From a level part of the visitor path, photograph the stonework against the city skyline.",
+        "about": "The ruins occupy the northernmost of the Three Hills. Compare the broad, dry-laid stone blocks with the later masonry before looking down over the lower city.",
+        "extraFaq": {
+          "question": "Can I walk on the old walls?",
+          "answer": "Stay on designated paths and photograph the masonry from the path. The museum prohibits climbing or sitting on the walls."
+        }
       },
       "bg": {
         "history": "Небет тепе пази следи от най-ранното селище на Трихълмието. Потърсете големите каменни блокове без спойка в най-старата крепостна стена и останките от средновековното водохранилище.",
-        "walk": "От Хисар капия тръгнете нагоре по улиците към Небет тепе. Снимайте зида на фона на града от равен участък на посетителската пътека."
+        "walk": "От Хисар капия тръгнете нагоре по улиците към Небет тепе. Снимайте зида на фона на града от равен участък на посетителската пътека.",
+        "about": "Руините заемат най-северния от Трихълмието хълм. Сравнете едрите блокове без спойка с по-късния зид, преди да погледнете към ниската част на града.",
+        "extraFaq": {
+          "question": "Може ли да се ходи по старите зидове?",
+          "answer": "Останете на обозначените алеи и снимайте от тях. Музеят забранява качването и сядането върху зидовете."
+        }
       },
       "zh": {
         "history": "内贝特山保留了三丘地区最早聚落的遗迹。留意最古老的防御墙上未用砂浆砌合的大块石材，以及中世纪蓄水池的遗存。",
-        "walk": "从希萨尔城门沿老城街巷上坡前往内贝特山。站在游览步道平坦处，把石墙和远处的城市天际线一起拍入。"
+        "walk": "从希萨尔城门沿老城街巷上坡前往内贝特山。站在游览步道平坦处，把石墙和远处的城市天际线一起拍入。",
+        "about": "遗址位于老城三丘最北端。先比较大块干砌石与后期砌墙的差异，再从步道俯瞰下方城区。",
+        "extraFaq": {
+          "question": "可以登上古城墙吗？",
+          "answer": "请沿标示步道参观，并从步道拍照。考古博物馆禁止攀爬或坐卧在遗址墙体上。"
+        }
       }
     }
   },
@@ -1769,15 +1784,30 @@
     "guide": {
       "en": {
         "history": "The hill became a protected natural landmark in 1995. Its syenite outcrops are the focus of the designation.",
-        "walk": "Use the paths from Ruski Boulevard and stay on the marked park routes. Photograph the city from the broad upper paths, with the trees and exposed rock in the foreground."
+        "walk": "Use the paths from Ruski Boulevard and stay on the marked park routes. Photograph the city from the broad upper paths, with the trees and exposed rock in the foreground.",
+        "about": "Bunardzhik is a protected natural landmark in central Plovdiv. On the climb, compare the exposed syenite with the wooded lower slopes, then use the open stretches to look back over town.",
+        "extraFaq": {
+          "question": "Which side is closest to the garden?",
+          "answer": "Approach from Ruski Boulevard on the east side of the hill. Use the park paths on the west side of the boulevard and allow time for the climb."
+        }
       },
       "bg": {
         "history": "Хълмът е обявен за природна забележителност през 1995 г. Опазването е насочено към неговите сиенитни скали.",
-        "walk": "Тръгнете по алеите от бул. „Руски“ и следвайте обозначените паркови маршрути. Снимайте града от широките горни алеи с дърветата и скалите на преден план."
+        "walk": "Тръгнете по алеите от бул. „Руски“ и следвайте обозначените паркови маршрути. Снимайте града от широките горни алеи с дърветата и скалите на преден план.",
+        "about": "Бунарджика е защитена природна забележителност в центъра на Пловдив. Сравнете откритите сиенитни скали с долните залесени склонове и се обърнете към града на откритите участъци.",
+        "extraFaq": {
+          "question": "Кой подход е най-близо до градината?",
+          "answer": "Подходете от бул. „Руски“ от източната страна на хълма. Използвайте алеите западно от булеварда и предвидете време за изкачването."
+        }
       },
       "zh": {
         "history": "布纳尔吉克山于1995年列为自然地标，保护重点是山体裸露的正长岩。",
-        "walk": "从鲁斯基大道进入公园，沿有标识的步道上行。在上段宽阔步道拍摄城市全景，把树木和裸露岩石收入前景。"
+        "walk": "从鲁斯基大道进入公园，沿有标识的步道上行。在上段宽阔步道拍摄城市全景，把树木和裸露岩石收入前景。",
+        "about": "布纳尔吉克山是普罗夫迪夫市中心的受保护自然地标。沿途可以对照裸露的正长岩与山脚林地，走到开阔路段再回望城区。",
+        "extraFaq": {
+          "question": "从花园过来走哪一侧？",
+          "answer": "从山体东侧的鲁斯基大道接近，走大道西侧的公园步道上山，给上坡路段多留一点时间。"
+        }
       }
     },
     "manager": {
@@ -1807,15 +1837,30 @@
     "guide": {
       "en": {
         "history": "The bridge carries the city-centre pedestrian route across the river. Its enclosed passage has shops, while the riverbank offers a view of the full span.",
-        "walk": "Enter from Rayko Daskalov Street on the south bank. Photograph the bridge from the riverside pavement before crossing."
+        "walk": "Enter from Rayko Daskalov Street on the south bank. Photograph the bridge from the riverside pavement before crossing.",
+        "about": "The covered passage extends the northern end of the city-centre pedestrian street across the Maritsa. The city publishes information about the connecting pedestrian zone.",
+        "extraFaq": {
+          "question": "Where can I see the full span?",
+          "answer": "Stay on the south-bank pavement and move away from the bridge entrance until the side of the crossing comes into view."
+        }
       },
       "bg": {
         "history": "Мостът продължава централната пешеходна ос отвъд реката. В покрития проход има магазини, а от брега се вижда цялото съоръжение.",
-        "walk": "Влезте откъм ул. „Райко Даскалов“ на южния бряг. Снимайте моста от крайбрежния тротоар, преди да прекосите реката."
+        "walk": "Влезте откъм ул. „Райко Даскалов“ на южния бряг. Снимайте моста от крайбрежния тротоар, преди да прекосите реката.",
+        "about": "Покритият проход продължава северния край на централната пешеходна улица отвъд Марица. Общината публикува информация за прилежащата пешеходна зона.",
+        "extraFaq": {
+          "question": "Откъде се вижда целият мост?",
+          "answer": "Останете на тротоара на южния бряг и се отдалечете от входа, докато се открие страничният изглед."
+        }
       },
       "zh": {
         "history": "这座桥把市中心步行区延伸到马里查河北岸。桥内有商铺，站在河岸才能看清完整的桥身。",
-        "walk": "从南岸的赖科·达斯卡洛夫街上桥。过河之前，可以先在河岸人行道上拍下桥身。"
+        "walk": "从南岸的赖科·达斯卡洛夫街上桥。过河之前，可以先在河岸人行道上拍下桥身。",
+        "about": "有盖桥廊把市中心步行街的北端延伸到马里查河北岸。普罗夫迪夫市政府发布与桥相接的步行区信息。",
+        "extraFaq": {
+          "question": "在哪里能看见完整桥身？",
+          "answer": "留在南岸人行道，沿河离开桥口一段距离，等桥的侧面完整进入视野再拍。"
+        }
       }
     }
   }

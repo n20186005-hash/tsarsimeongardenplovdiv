@@ -21,7 +21,7 @@ export default function TopicLinks({ locale }: { locale: string }) {
 
   const language = locale as Locale;
   const nearby = guideLabels[language];
-  const featured = ['nearby/balabanov-house', 'nearby/small-basilica', 'nearby/ethnographic-museum'];
+  const featured = ['nearby/balabanov-house', 'nearby/small-basilica', 'nearby/ethnographic-museum', 'nearby/nebet-tepe', 'nearby/maritsa-pedestrian-bridge', 'nearby/bunardzhik'];
   return (
     <>
       <section aria-labelledby="nearby-sights-heading">
